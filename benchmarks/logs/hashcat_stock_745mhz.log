@@ -1,0 +1,155 @@
+hashcat (v6.2.6) starting in backend information mode
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+OpenCL Info:
+============
+
+OpenCL Platform ID #1
+  Vendor..: Intel(R) Corporation
+  Name....: Intel(R) OpenCL
+  Version.: OpenCL 3.0 WINDOWS
+
+  Backend Device ID #1
+    Type...........: CPU
+    Vendor.ID......: 8
+    Vendor.........: Intel(R) Corporation
+    Name...........: Intel(R) Xeon(R) CPU E5-2698 v3 @ 2.30GHz
+    Version........: OpenCL 3.0 (Build 0)
+    Processor(s)...: 32
+    Clock..........: 2300
+    Memory.Total...: 65435 MB (limited to 16358 MB allocatable in one block)
+    Memory.Free....: 32685 MB
+    Local.Memory...: 256 KB
+    OpenCL.Version.: OpenCL C 3.0 
+    Driver.Version.: 2025.19.4.0.18_160000.xmain-hotfix
+
+OpenCL Platform ID #2
+  Vendor..: NVIDIA Corporation
+  Name....: NVIDIA CUDA
+  Version.: OpenCL 1.2 CUDA 8.0.46
+
+  Backend Device ID #2
+    Type...........: GPU
+    Vendor.ID......: 32
+    Vendor.........: NVIDIA Corporation
+    Name...........: GRID K2
+    Version........: OpenCL 1.2 CUDA
+    Processor(s)...: 8
+    Clock..........: 745
+    Memory.Total...: 4096 MB (limited to 1024 MB allocatable in one block)
+    Memory.Free....: 3392 MB
+    Local.Memory...: 48 KB
+    OpenCL.Version.: OpenCL C 1.2 
+    Driver.Version.: 369.49
+    PCI.Addr.BDF...: 04:00.0
+
+  Backend Device ID #3
+    Type...........: GPU
+    Vendor.ID......: 32
+    Vendor.........: NVIDIA Corporation
+    Name...........: Quadro 2000
+    Version........: OpenCL 1.1 CUDA
+    Processor(s)...: 4
+    Clock..........: 1251
+    Memory.Total...: 1024 MB (limited to 256 MB allocatable in one block)
+    Memory.Free....: 768 MB
+    Local.Memory...: 48 KB
+    OpenCL.Version.: OpenCL C 1.1 
+    Driver.Version.: 369.49
+    PCI.Addr.BDF...: 06:00.0
+
+  Backend Device ID #4
+    Type...........: GPU
+    Vendor.ID......: 32
+    Vendor.........: NVIDIA Corporation
+    Name...........: GRID K2
+    Version........: OpenCL 1.2 CUDA
+    Processor(s)...: 8
+    Clock..........: 745
+    Memory.Total...: 4096 MB (limited to 1024 MB allocatable in one block)
+    Memory.Free....: 3392 MB
+    Local.Memory...: 48 KB
+    OpenCL.Version.: OpenCL C 1.2 
+    Driver.Version.: 369.49
+    PCI.Addr.BDF...: 05:00.0
+
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+
+=== BENCH ===
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #4: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #4: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+# option: --backend-devices=2,4
+# option: --optimized-kernel-enable
+The plugin 2500 is deprecated and was replaced with plugin 22000. For more details, please read: https://hashcat.net/forum/thread-10253.html
+
+2:2500:745:2500:91.91:22076
+4:2500:745:2500:91.91:22111
+Started: Sat Dec 19 11:10:02 2026
+Stopped: Sat Dec 19 11:10:27 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+nvmlDeviceGetFanSpeed(): Not Supported
+

@@ -1,0 +1,558 @@
+
+[LuxCore][0.000] Configuration: 
+[LuxCore][0.000]   opencl.platform.index = "-1"
+[LuxCore][0.000]   opencl.cpu.use = "0"
+[LuxCore][0.000]   opencl.gpu.use = "1"
+[LuxCore][0.000]   opencl.gpu.workgroup.size = "64"
+[LuxCore][0.000]   scene.epsilon.min = "0.00001"
+[LuxCore][0.000]   scene.epsilon.max = "0.01"
+[LuxCore][0.000]   renderengine.type = "PATHOCL"
+[LuxCore][0.000]   accelerator.instances.enable = "0"
+[LuxCore][0.000]   path.maxdepth = "12"
+[LuxCore][0.000]   film.width = "800"
+[LuxCore][0.000]   film.height = "800"
+[LuxCore][0.000]   sampler.type = "RANDOM"
+[LuxCore][0.000]   film.filter.type = "GAUSSIAN"
+[LuxCore][0.000]   film.filter.xwidth = "2"
+[LuxCore][0.000]   film.filter.ywidth = "2"
+[LuxCore][0.000]   film.imagepipeline.0.type = "TONEMAP_LINEAR"
+[LuxCore][0.000]   film.imagepipeline.0.scale = "0.000000065"
+[LuxCore][0.000]   film.imagepipeline.1.type = "CAMERA_RESPONSE_FUNC"
+[LuxCore][0.000]   film.imagepipeline.1.name = "Ektachrome_320TCD"
+[LuxCore][0.000]   film.imagepipeline.2.type = "GAMMA_CORRECTION"
+[LuxCore][0.000]   film.imagepipeline.2.value = "2.2"
+[LuxCore][0.000]   scene.file = "scenes/mic/scene.scn"
+[LuxCore][0.000]   opencl.devices.select = "0101"
+[LuxCore][0.000]   batch.halttime = "120"
+[SDL][0.000] Reading scene: scenes/mic/scene.scn
+[SDL][0.031] Camera type: perspective
+[SDL][0.031] Camera position: Point[0.567822, -0.685899, 0.151556]
+[SDL][0.031] Camera target: Point[-0.060826, 0.0734742, -0.016235]
+[SDL][0.031] Camera clipping plane disabled
+[SDL][0.031] Texture definition: texture-0x7f9a42bd57d0
+[SDL][0.031] Texture definition: texture-0x7f9a42bd4e70
+[SDL][0.031] Texture definition: texture-0x7f9a42bd4f50
+[SDL][0.031] Texture definition: texture-0x7f9a3db6e680
+[SDL][0.031] Texture definition: texture-0x7f9a3db76b90
+[SDL][0.031] Texture definition: texture-0x7f9a3db771c0
+[SDL][0.031] Texture definition: texture-0x7f9a3db768b0
+[SDL][0.031] Texture definition: texture-0x7f9a3db77610
+[SDL][0.031] Texture definition: texture-0x7f9a3db77c20
+[SDL][0.031] Texture definition: texture-0x7f9a3db78690
+[SDL][0.031] Texture definition: texture-0x7f9a3db78890
+[SDL][0.031] Texture definition: texture-0x7f9a3db78ab0
+[SDL][0.031] Texture definition: texture-0x7f9a3db78970
+[SDL][0.031] Texture definition: texture-0x7f9a3db78010
+[SDL][0.031] Texture definition: texture-0x7f9a3db77fb0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8a5d0
+[SDL][0.031] Texture definition: texture-0x7f9a3db79410
+[SDL][0.031] Texture definition: texture-0x7f9a3db78ef0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8ace0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8b030
+[SDL][0.031] Texture definition: texture-0x7f9a3db8ba30
+[SDL][0.031] Texture definition: texture-0x7f9a3db8b000
+[SDL][0.031] Texture definition: texture-0x7f9a3db8c0e0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8c2f0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8c630
+[SDL][0.031] Texture definition: texture-0x7f9a3db8c890
+[SDL][0.031] Texture definition: texture-0x7f9a3db8d2c0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8cb40
+[SDL][0.031] Texture definition: texture-0x7f9a3db8d3b0
+[SDL][0.031] Texture definition: texture-0x7f9a3db8cd80
+[SDL][0.031] Texture definition: texture-0x7f9a3db93560
+[SDL][0.031] Texture definition: texture-0x7f9a3db9d730
+[SDL][0.031] Texture definition: texture-0x7f9a3dc6a150
+[SDL][0.031] Reading texture map: scenes/mic/imagemap-00001.exr
+[SDL][0.046] Texture definition: texture-0x7f9a3db8aa90
+[SDL][0.046] Texture definition: texture-0x7f9a3db8ac30
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6abb0
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6af40
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6aa40
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6aeb0
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6bc40
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6c4a0
+[SDL][0.046] Texture definition: texture-0x7f9a3dc6bf20
+[SDL][0.046] Reading texture map: scenes/mic/imagemap-00002.exr
+[SDL][0.062] Texture definition: texture-0x7f9a3db13ca0
+[SDL][0.062] Texture definition: texture-0x7f9a3db13f00
+[SDL][0.062] Texture definition: texture-0x7f9a3db142d0
+[SDL][0.062] Texture definition: texture-0x7f9a3db13d80
+[SDL][0.062] Texture definition: texture-0x7f9a3db14130
+[SDL][0.062] Texture definition: texture-0x7f9a3eb054d0
+[SDL][0.062] Texture definition: texture-0x7f9a3ef059b0
+[SDL][0.062] Reading texture map: scenes/mic/imagemap-00003.exr
+[SDL][0.078] Texture definition: texture-0x7f9a3ef055a0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef064d0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef06d70
+[SDL][0.078] Texture definition: texture-0x7f9a3ef07000
+[SDL][0.078] Texture definition: texture-0x7f9a3ef07190
+[SDL][0.078] Texture definition: texture-0x7f9a3ef06fd0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef07d80
+[SDL][0.078] Texture definition: texture-0x7f9a3ef07fc0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef07660
+[SDL][0.078] Texture definition: texture-0x7f9a3ef07460
+[SDL][0.078] Texture definition: texture-0x7f9a3ef08620
+[SDL][0.078] Texture definition: texture-0x7f9a3ef08720
+[SDL][0.078] Texture definition: texture-0x7f9a3ef0eae0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef0e930
+[SDL][0.078] Texture definition: texture-0x7f9a3ef0eac0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef0f450
+[SDL][0.078] Texture definition: texture-0x7f9a3ef0e7c0
+[SDL][0.078] Texture definition: texture-0x7f9a3dc6a800
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9b1b0
+[SDL][0.078] Texture definition: texture-0x7f9a3ef0f860
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9ad90
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9b080
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9ba10
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9bc10
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9a110
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9bf60
+[SDL][0.078] Texture definition: texture-0x7f9a3ef9c190
+[SDL][0.078] Texture definition: texture-0x7f9a3db16120
+[SDL][0.078] Texture definition: texture-0x7f9a3db16540
+[SDL][0.078] Texture definition: texture-0x7f9a3db16dc0
+[SDL][0.078] Texture definition: texture-0x7f9a3db17050
+[SDL][0.078] Texture definition: texture-0x7f9a3db172e0
+[SDL][0.078] Texture definition: texture-0x7f9a3db179d0
+[SDL][0.078] Texture definition: texture-0x7f9a3db16bd0
+[SDL][0.078] Texture definition: texture-0x7f9a3f031b90
+[SDL][0.078] Texture definition: texture-0x7f9a3f031aa0
+[SDL][0.078] Texture definition: texture-0x7f9a3f031f90
+[SDL][0.078] Texture definition: texture-0x7f9a3f03cad0
+[SDL][0.078] Texture definition: texture-0x7f9a3f032b40
+[SDL][0.078] Texture definition: texture-0x7f9a3f03d2f0
+[SDL][0.078] Texture definition: texture-0x7f9a3f03cc40
+[SDL][0.078] Texture definition: texture-0x7f9a3f03ce20
+[SDL][0.078] Texture definition: texture-0x7f9a3f03e1e0
+[SDL][0.078] Texture definition: texture-0x7f9a3f03f100
+[SDL][0.078] Texture definition: texture-0x7f9a3f03f710
+[SDL][0.078] Texture definition: texture-0x7f9a3f03f900
+[SDL][0.078] Texture definition: texture-0x7f9a3f03fb70
+[SDL][0.078] Texture definition: texture-0x7f9a3f03fe40
+[SDL][0.078] Texture definition: texture-0x7f9a3f040100
+[SDL][0.078] Texture definition: texture-0x7f9a3f03e1c0
+[SDL][0.078] Texture definition: texture-0x7f9a3f040980
+[SDL][0.078] Texture definition: texture-0x7f9a3f0408d0
+[SDL][0.078] Texture definition: texture-0x7f9a3f0405a0
+[SDL][0.078] Texture definition: texture-0x7f9a3f040420
+[SDL][0.078] Texture definition: texture-0x7f9a3f041f90
+[SDL][0.078] Texture definition: texture-0x7f9a3f0421e0
+[SDL][0.078] Texture definition: texture-0x7f9a3f042a30
+[SDL][0.078] Texture definition: texture-0x7f9a3f03f2a0
+[SDL][0.078] Texture definition: texture-0x7f9a3f044640
+[SDL][0.078] Texture definition: texture-0x7f9a3f044110
+[SDL][0.078] Texture definition: texture-0x7f9a3f044310
+[SDL][0.078] Texture definition: texture-0x7f9a3f044830
+[SDL][0.078] Texture definition: texture-0x7f9a3f045180
+[SDL][0.078] Texture definition: texture-0x7f9a3f044890
+[SDL][0.078] Texture definition: texture-0x7f9a3f04a4c0
+[SDL][0.078] Texture definition: texture-0x7f9a3f04a830
+[SDL][0.078] Texture definition: texture-0x7f9a3f04aad0
+[SDL][0.078] Texture definition: texture-0x7f9a3f04af70
+[SDL][0.078] Texture definition: texture-0x7f9a3f04a880
+[SDL][0.078] Texture definition: texture-0x7f9a3f04b440
+[SDL][0.078] Texture definition: texture-0x7f9a3f04d3e0
+[SDL][0.078] Texture definition: texture-0x7f9a3f04d780
+[SDL][0.078] Texture definition: texture-0x7f9a3f04d980
+[SDL][0.078] Texture definition: texture-0x7f9a3f04dbf0
+[SDL][0.078] Texture definition: texture-0x7f9a3f04dec0
+[SDL][0.078] Texture definition: texture-0x7f9a3f04e180
+[SDL][0.078] Texture definition: texture-0x7f9a3f0703f0
+[SDL][0.078] Texture definition: texture-0x7f9a3f296400
+[SDL][0.078] Reading texture map: scenes/mic/imagemap-00004.exr
+[SDL][0.093] Texture definition: texture-0x7f9a3f2966b0
+[SDL][0.093] Texture definition: texture-0x7f9a3f2969f0
+[SDL][0.093] Texture definition: texture-0x7f9a3ef0fd00
+[SDL][0.093] Texture definition: texture-0x7f9a3ef10090
+[SDL][0.093] Texture definition: texture-0x7f9a3f0703b0
+[SDL][0.093] Texture definition: texture-0x7f9a3f298150
+[SDL][0.093] Texture definition: texture-0x7f9a3f2983f0
+[SDL][0.093] Texture definition: texture-0x7f9a3f298750
+[SDL][0.093] Texture definition: texture-0x7f9a3f298a10
+[SDL][0.093] Texture definition: texture-0x7f9a3f298c90
+[SDL][0.093] Texture definition: texture-0x7f9a3f295f50
+[SDL][0.093] Texture definition: texture-0x7f9a3f298fc0
+[SDL][0.093] Texture definition: texture-0x7f9a3f299270
+[SDL][0.093] Texture definition: texture-0x7f9a3f299520
+[SDL][0.093] Texture definition: texture-0x7f9a3db30930
+[SDL][0.093] Reading texture map: scenes/mic/imagemap-00005.exr
+[SDL][0.093] Texture definition: texture-0x7f9a3db32a30
+[SDL][0.093] Texture definition: texture-0x7f9a3db33000
+[SDL][0.093] Texture definition: texture-0x7f9a3db333c0
+[SDL][0.093] Texture definition: texture-0x7f9a3db33610
+[SDL][0.093] Texture definition: texture-0x7f9a3db37d20
+[SDL][0.093] Texture definition: texture-0x7f9a3db37fd0
+[SDL][0.093] Texture definition: texture-0x7f9a3db38540
+[SDL][0.093] Texture definition: texture-0x7f9a3db37e90
+[SDL][0.093] Texture definition: texture-0x7f9a3f704800
+[SDL][0.093] Texture definition: texture-0x7f9a3f704ab0
+[SDL][0.093] Texture definition: texture-0x7f9a3f705480
+[SDL][0.093] Texture definition: texture-0x7f9a3f704970
+[SDL][0.093] Texture definition: texture-0x7f9a3f704580
+[SDL][0.093] Texture definition: texture-0x7f9a3f796250
+[SDL][0.093] Texture definition: texture-0x7f9a3f796590
+[SDL][0.093] Texture definition: texture-0x7f9a3f796790
+[SDL][0.093] Texture definition: texture-0x7f9a3f796a00
+[SDL][0.093] Texture definition: texture-0x7f9a3f7968c0
+[SDL][0.093] Texture definition: texture-0x7f9a3f796f00
+[SDL][0.093] Texture definition: texture-0x7f9a3f974bf0
+[SDL][0.093] Reading texture map: scenes/mic/imagemap-00006.exr
+[SDL][0.109] Texture definition: texture-0x7f9a3fa5f760
+[SDL][0.109] Texture definition: texture-0x7f9a3fa5f4e0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa5fe80
+[SDL][0.109] Texture definition: texture-0x7f9a3fa600d0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa5fe20
+[SDL][0.109] Texture definition: texture-0x7f9a3fa609f0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa60c10
+[SDL][0.109] Texture definition: texture-0x7f9a3fa600a0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa615b0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa60ed0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa6eb60
+[SDL][0.109] Texture definition: texture-0x7f9a3f0619e0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa60ad0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa6f360
+[SDL][0.109] Texture definition: texture-0x7f9a3fa6f290
+[SDL][0.109] Texture definition: texture-0x7f9a3fa6f8a0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa6fb50
+[SDL][0.109] Texture definition: texture-0x7f9a3f0619a0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa703d0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa6fe30
+[SDL][0.109] Texture definition: texture-0x7f9a3fa71090
+[SDL][0.109] Texture definition: texture-0x7f9a3fa71300
+[SDL][0.109] Texture definition: texture-0x7f9a3fa715b0
+[SDL][0.109] Texture definition: texture-0x7f9a3fa71860
+[SDL][0.109] Texture definition: texture-0x7f9a3fa72440
+[SDL][0.109] Reading texture map: scenes/mic/imagemap-00007.exr
+[SDL][0.125] Material definition: material-0x7f9a42bd7320
+[SDL][0.125] Material definition: material-0x7f9a3dab11c0
+[SDL][0.125] Material definition: material-0x7f9a3db6ed10
+[SDL][0.125] Material definition: material-0x7f9a3db79bf0
+[SDL][0.125] Material definition: material-0x7f9a3db8d850
+[SDL][0.125] Material definition: material-0x7f9a3db8f0b0
+[SDL][0.125] Material definition: material-0x7f9a3db938b0
+[SDL][0.125] Material definition: material-0x7f9a3dc6b6a0
+[SDL][0.125] Material definition: material-0x7f9a3dc6c040
+[SDL][0.125] Material definition: material-0x7f9a3dc6bf50
+[SDL][0.125] Material definition: material-0x7f9a3dc6c8d0
+[SDL][0.125] Material definition: material-0x7f9a3dd390f0
+[SDL][0.125] Material definition: material-0x7f9a3db148e0
+[SDL][0.125] Material definition: material-0x7f9a3ef08ed0
+[SDL][0.125] Material definition: material-0x7f9a3dc6a1e0
+[SDL][0.125] Material definition: material-0x7f9a3ef9d260
+[SDL][0.125] Material definition: material-0x7f9a3f032c90
+[SDL][0.125] Material definition: material-0x7f9a3f03d7b0
+[SDL][0.125] Material definition: material-0x7f9a3f03e280
+[SDL][0.125] Material definition: material-0x7f9a3f040fe0
+[SDL][0.125] Material definition: material-0x7f9a3f043040
+[SDL][0.125] Material definition: material-0x7f9a3f045270
+[SDL][0.125] Material definition: material-0x7f9a3f04b460
+[SDL][0.125] Material definition: material-0x7f9a3f04efe0
+[SDL][0.125] Material definition: material-0x7f9a3f297e00
+[SDL][0.125] Material definition: material-0x7f9a3f29a660
+[SDL][0.125] Material definition: material-0x7f9a3db30bb0
+[SDL][0.125] Material definition: material-0x7f9a3db34330
+[SDL][0.156] Material definition: material-0x7f9a3f55c4e0
+[SDL][0.156] Material definition: material-0x7f9a3f7055c0
+[SDL][0.156] Material definition: material-0x7f9a3f797f10
+[SDL][0.156] Material definition: material-0x7f9a3f7980e0
+[SDL][0.156] Material definition: material-0x7f9a3f974e40
+[SDL][0.156] Material definition: material-0x7f9a3fa61bc0
+[SDL][0.156] Material definition: material-0x7f9a3fa70a30
+[SDL][0.156] Material definition: material-0x7f9a3fa726f0
+[SDL][0.156] Material definition: material-0x7f9a3fb1de70
+[SDL][0.875] Scene objects count: 566
+[SDL][0.875] Light definition: light-0x7f9a42bd7b30
+[SDL][0.875] Reading texture map: scenes/mic/imagemap-00000.exr
+[LuxCore][1.078] Film resolution: 800x800
+[LuxRays][1.250] OpenCL Platform 0: Intel(R) Corporation
+[LuxRays][1.250] OpenCL Platform 1: NVIDIA Corporation
+[LuxRays][1.250] Device 0 name: NativeThread
+[LuxRays][1.250] Device 0 type: NATIVE_THREAD
+[LuxRays][1.250] Device 0 compute units: 1
+[LuxRays][1.250] Device 0 preferred float vector width: 4
+[LuxRays][1.250] Device 0 max allocable memory: 0MBytes
+[LuxRays][1.250] Device 0 max allocable memory block size: 0MBytes
+[LuxRays][1.250] Device 1 name: Intel(R) Xeon(R) CPU E5-2698 v3 @ 2.30GHz
+[LuxRays][1.250] Device 1 type: OPENCL_CPU
+[LuxRays][1.250] Device 1 compute units: 32
+[LuxRays][1.250] Device 1 preferred float vector width: 8
+[LuxRays][1.250] Device 1 max allocable memory: 65435MBytes
+[LuxRays][1.250] Device 1 max allocable memory block size: 32717MBytes
+[LuxRays][1.250] Device 2 name: GRID K2
+[LuxRays][1.250] Device 2 type: OPENCL_GPU
+[LuxRays][1.250] Device 2 compute units: 8
+[LuxRays][1.250] Device 2 preferred float vector width: 1
+[LuxRays][1.250] Device 2 max allocable memory: 4096MBytes
+[LuxRays][1.250] Device 2 max allocable memory block size: 1024MBytes
+[LuxRays][1.250] Device 3 name: Quadro 2000
+[LuxRays][1.250] Device 3 type: OPENCL_GPU
+[LuxRays][1.250] Device 3 compute units: 4
+[LuxRays][1.250] Device 3 preferred float vector width: 1
+[LuxRays][1.250] Device 3 max allocable memory: 1024MBytes
+[LuxRays][1.250] Device 3 max allocable memory block size: 256MBytes
+[LuxRays][1.250] Device 4 name: GRID K2
+[LuxRays][1.250] Device 4 type: OPENCL_GPU
+[LuxRays][1.250] Device 4 compute units: 8
+[LuxRays][1.250] Device 4 preferred float vector width: 1
+[LuxRays][1.250] Device 4 max allocable memory: 4096MBytes
+[LuxRays][1.250] Device 4 max allocable memory block size: 1024MBytes
+[LuxRays][1.250] Preprocessing DataSet
+[LuxRays][1.250] Total vertex count: 924658
+[LuxRays][1.250] Total triangle count: 1769766
+[LuxRays][1.265] Preprocessing DataSet done
+[LuxRays][1.281] Creating 2 intersection device(s)
+[LuxRays][1.281] Allocating intersection device 0: GRID K2 (Type = OPENCL_GPU)
+[LuxRays][1.281] Allocating intersection device 1: GRID K2 (Type = OPENCL_GPU)
+[LuxCore][1.281] OpenCL Devices used:
+[LuxCore][1.281] [GRID K2Intersect]
+[LuxCore][1.281]   Device OpenCL version: OpenCL 1.2 CUDA
+[LuxCore][1.281] [GRID K2Intersect]
+[LuxCore][1.281]   Device OpenCL version: OpenCL 1.2 CUDA
+[LuxRays][1.281] Adding DataSet accelerator: BVH
+[LuxRays][1.281] Total vertex count: 924658
+[LuxRays][1.281] Total triangle count: 1769766
+[LuxRays][1.328] BVH Dataset preprocessing time: 47ms
+[LuxRays][1.328] Building BVH, primitives: 1769766
+[LuxRays][2.171] BVH build hierarchy time: 843ms
+[LuxRays][2.171] Pre-processing BVH, total nodes: 2653440
+[LuxRays][2.453] BVH build array time: 281ms
+[LuxRays][2.453] Total BVH memory usage: 82920Kbytes
+[LuxRays][2.453] BVH build time: 1172ms
+[LuxCore][2.468] Configuring 2 CPU render threads
+[LuxRays][2.546] [OpenCL device::GRID K2Intersect] Vertices buffer size (Page 0, 924658 vertices): 10835Kbytes
+[LuxRays][2.625] [OpenCL device::GRID K2Intersect] BVH buffer size (Page 0, 2653440 nodes): 82920Kbytes
+[LuxRays][2.859] [OpenCL device::GRID K2Intersect] Vertices buffer size (Page 0, 924658 vertices): 10835Kbytes
+[LuxRays][2.937] [OpenCL device::GRID K2Intersect] BVH buffer size (Page 0, 2653440 nodes): 82920Kbytes
+[LuxCore][2.968] [PathOCLRenderEngine] OpenCL task count: 1048576
+[LuxCore][2.968] [PathOCLBaseRenderEngine] OpenCL max. page memory size: 1048576Kbytes
+[LuxCore][2.968] Compile Geometry
+[LuxCore][3.031] Scene geometry compilation time: 62ms
+[LuxCore][3.031] Compile 187 Textures
+[LuxCore][3.031] Textures compilation time: 0ms
+[LuxCore][3.031] Compile 37 Materials
+[LuxCore][3.031] Material compilation time: 0ms
+[LuxCore][3.031] Compile Lights
+[LuxCore][3.125] Lights compilation time: 94ms
+[LuxCore][3.125] Compile ImageMaps
+[LuxCore][3.156] Image maps page(s) count: 1
+[LuxCore][3.156]  RGB channel page 0 size: 44248Kbytes
+[LuxCore][3.156] Texture maps compilation time: 30ms
+[LuxCore][3.156] Starting 2 PathOCL render threads
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] Camera buffer size: 5444bytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] Normals buffer size: 10649Kbytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] UVs buffer size: 1972Kbytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] Colors buffer size: 337Kbytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] Vertices buffer size: 10649Kbytes
+[LuxCore][3.156] [PathOCLBaseRenderThread::0] Triangles buffer size: 20436Kbytes
+[LuxCore][3.171] [PathOCLBaseRenderThread::0] Mesh description buffer size: 84Kbytes
+[LuxCore][3.171] [PathOCLBaseRenderThread::0] ImageMap descriptions buffer size: 192bytes
+[LuxCore][3.171] [PathOCLBaseRenderThread::0] ImageMaps buffer size: 44248Kbytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] Textures buffer size: 49Kbytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] Materials buffer size: 4440bytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] Mesh material index buffer size: 2264bytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] Lights buffer size: 292bytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] Env. light indices buffer size: 4bytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] Light offsets buffer size: 2264bytes
+[LuxCore][3.187] [PathOCLBaseRenderThread::0] InfiniteLight distributions buffer size: 102480Kbytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] LightsDistribution buffer size: 16bytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] Ray buffer size: 49152Kbytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] RayHit buffer size: 20480Kbytes
+[LuxCore][3.218] [PathOCLRenderThread::0] Size of a GPUTask: 160bytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] GPUTask buffer size: 163840Kbytes
+[LuxCore][3.218] [PathOCLRenderThread::0] Size of a GPUTask DirectLight: 68bytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] GPUTaskDirectLight buffer size: 69632Kbytes
+[LuxCore][3.218] [PathOCLRenderThread::0] Size of a GPUTask State: 168bytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] GPUTaskState buffer size: 172032Kbytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] GPUTask Stats buffer size: 4096Kbytes
+[LuxCore][3.218] [PathOCLRenderThread::0] Size of a Sample: 32bytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] Sample buffer size: 32768Kbytes
+[LuxCore][3.218] [PathOCLRenderThread::0] Sample dimensions: 114
+[LuxCore][3.218] [PathOCLRenderThread::0] Size of a SampleData: 8bytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] SampleData buffer size: 8192Kbytes
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] Defined symbols:  -D LUXRAYS_OPENCL_KERNEL -D SLG_OPENCL_KERNEL -D RENDER_ENGINE_PATHOCL -D PARAM_RAY_EPSILON_MIN=1.000000e-005f -D PARAM_RAY_EPSILON_MAX=1.000000e-002f -D PARAM_LIGHT_WORLD_RADIUS_SCALE=1.000000e+001f -D PARAM_ACCEL_BVH -D PARAM_FILM_RADIANCE_GROUP_0 -D PARAM_FILM_RADIANCE_GROUP_COUNT=1 -D PARAM_HAS_NORMALS_BUFFER -D PARAM_HAS_UVS_BUFFER -D PARAM_HAS_COLS_BUFFER -D PARAM_ENABLE_TEX_CONST_FLOAT -D PARAM_ENABLE_TEX_CONST_FLOAT3 -D PARAM_ENABLE_TEX_IMAGEMAP -D PARAM_ENABLE_TEX_SCALE -D PARAM_ENABLE_FRESNEL_APPROX_N -D PARAM_ENABLE_FRESNEL_APPROX_K -D PARAM_ENABLE_TEX_MIX -D PARAM_ENABLE_FBM_TEX -D PARAM_ENABLE_BLENDER_CLOUDS -D PARAM_ENABLE_BLENDER_STUCCI -D PARAM_ENABLE_MAT_MATTE -D PARAM_ENABLE_MAT_ROUGHMATTE -D PARAM_ENABLE_MAT_MIX -D PARAM_ENABLE_MAT_NULL -D PARAM_ENABLE_MAT_MATTETRANSLUCENT -D PARAM_ENABLE_MAT_GLOSSY2 -D PARAM_ENABLE_MAT_GLOSSY2_ABSORPTION -D PARAM_ENABLE_MAT_GLOSSY2_INDEX -D PARAM_ENABLE_MAT_METAL2 -D PARAM_ENABLE_MAT_CLOTH -D PARAM_HAS_PASSTHROUGH -D PARAM_CAMERA_TYPE=0 -D PARAM_CAMERA_HAS_DOF -D PARAM_HAS_INFINITELIGHT -D PARAM_TRIANGLE_LIGHT_COUNT=0 -D PARAM_LIGHT_COUNT=1 -D PARAM_HAS_INFINITELIGHTS -D PARAM_HAS_ENVLIGHTS -D PARAM_HAS_IMAGEMAPS -D PARAM_IMAGEMAPS_PAGE_0 -D PARAM_IMAGEMAPS_COUNT=1 -D PARAM_HAS_BUMPMAPS -D PARAM_DEVICE_INDEX=0 -D PARAM_DEVICE_COUNT=2  -D PARAM_TASK_COUNT=1048576 -D PARAM_MAX_PATH_DEPTH=12 -D PARAM_RR_DEPTH=3 -D PARAM_RR_CAP=5.000000e-001f -D PARAM_RADIANCE_CLAMP_MAXVALUE=0.000000e+000f -D PARAM_PDF_CLAMP_VALUE=0.000000e+000f -D PARAM_IMAGE_FILTER_TYPE=2 -D PARAM_IMAGE_FILTER_WIDTH_X=2.000000e+000f -D PARAM_IMAGE_FILTER_WIDTH_Y=2.000000e+000f -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_X=1 -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_Y=1 -D PARAM_IMAGE_FILTER_GAUSSIAN_ALPHA=2.000000e+000f -D PARAM_SAMPLER_TYPE=0
+[LuxCore][3.218] [PathOCLBaseRenderThread::0] Compiling kernels 
+[LuxCore][8.671] [PathOCLBaseRenderThread::0] Kernels not cached
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling Film_Clear Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling Init Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_RT_NEXT_VERTEX Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_HIT_NOTHING Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_HIT_OBJECT Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_RT_DL Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_DL_ILLUMINATE Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_DL_SAMPLE_BSDF Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_GENERATE_NEXT_VERTEX_RAY Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_SPLAT_SAMPLE Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_NEXT_SAMPLE Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_GENERATE_CAMERA_RAY Kernel
+[LuxCore][8.687] [PathOCLBaseRenderThread::0] Kernels compilation time: 5468ms
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] Camera buffer size: 5444bytes
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] Normals buffer size: 10649Kbytes
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] UVs buffer size: 1972Kbytes
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] Colors buffer size: 337Kbytes
+[LuxCore][8.687] [PathOCLBaseRenderThread::1] Vertices buffer size: 10649Kbytes
+[LuxCore][8.703] [PathOCLBaseRenderThread::1] Triangles buffer size: 20436Kbytes
+[LuxCore][8.718] [PathOCLBaseRenderThread::1] Mesh description buffer size: 84Kbytes
+[LuxCore][8.718] [PathOCLBaseRenderThread::1] ImageMap descriptions buffer size: 192bytes
+[LuxCore][8.718] [PathOCLBaseRenderThread::1] ImageMaps buffer size: 44248Kbytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] Textures buffer size: 49Kbytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] Materials buffer size: 4440bytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] Mesh material index buffer size: 2264bytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] Lights buffer size: 292bytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] Env. light indices buffer size: 4bytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] Light offsets buffer size: 2264bytes
+[LuxCore][8.734] [PathOCLBaseRenderThread::1] InfiniteLight distributions buffer size: 102480Kbytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] LightsDistribution buffer size: 16bytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] Ray buffer size: 49152Kbytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] RayHit buffer size: 20480Kbytes
+[LuxCore][8.765] [PathOCLRenderThread::1] Size of a GPUTask: 160bytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] GPUTask buffer size: 163840Kbytes
+[LuxCore][8.765] [PathOCLRenderThread::1] Size of a GPUTask DirectLight: 68bytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] GPUTaskDirectLight buffer size: 69632Kbytes
+[LuxCore][8.765] [PathOCLRenderThread::1] Size of a GPUTask State: 168bytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] GPUTaskState buffer size: 172032Kbytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] GPUTask Stats buffer size: 4096Kbytes
+[LuxCore][8.765] [PathOCLRenderThread::1] Size of a Sample: 32bytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] Sample buffer size: 32768Kbytes
+[LuxCore][8.765] [PathOCLRenderThread::1] Sample dimensions: 114
+[LuxCore][8.765] [PathOCLRenderThread::1] Size of a SampleData: 8bytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] SampleData buffer size: 8192Kbytes
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] Defined symbols:  -D LUXRAYS_OPENCL_KERNEL -D SLG_OPENCL_KERNEL -D RENDER_ENGINE_PATHOCL -D PARAM_RAY_EPSILON_MIN=1.000000e-005f -D PARAM_RAY_EPSILON_MAX=1.000000e-002f -D PARAM_LIGHT_WORLD_RADIUS_SCALE=1.000000e+001f -D PARAM_ACCEL_BVH -D PARAM_FILM_RADIANCE_GROUP_0 -D PARAM_FILM_RADIANCE_GROUP_COUNT=1 -D PARAM_HAS_NORMALS_BUFFER -D PARAM_HAS_UVS_BUFFER -D PARAM_HAS_COLS_BUFFER -D PARAM_ENABLE_TEX_CONST_FLOAT -D PARAM_ENABLE_TEX_CONST_FLOAT3 -D PARAM_ENABLE_TEX_IMAGEMAP -D PARAM_ENABLE_TEX_SCALE -D PARAM_ENABLE_FRESNEL_APPROX_N -D PARAM_ENABLE_FRESNEL_APPROX_K -D PARAM_ENABLE_TEX_MIX -D PARAM_ENABLE_FBM_TEX -D PARAM_ENABLE_BLENDER_CLOUDS -D PARAM_ENABLE_BLENDER_STUCCI -D PARAM_ENABLE_MAT_MATTE -D PARAM_ENABLE_MAT_ROUGHMATTE -D PARAM_ENABLE_MAT_MIX -D PARAM_ENABLE_MAT_NULL -D PARAM_ENABLE_MAT_MATTETRANSLUCENT -D PARAM_ENABLE_MAT_GLOSSY2 -D PARAM_ENABLE_MAT_GLOSSY2_ABSORPTION -D PARAM_ENABLE_MAT_GLOSSY2_INDEX -D PARAM_ENABLE_MAT_METAL2 -D PARAM_ENABLE_MAT_CLOTH -D PARAM_HAS_PASSTHROUGH -D PARAM_CAMERA_TYPE=0 -D PARAM_CAMERA_HAS_DOF -D PARAM_HAS_INFINITELIGHT -D PARAM_TRIANGLE_LIGHT_COUNT=0 -D PARAM_LIGHT_COUNT=1 -D PARAM_HAS_INFINITELIGHTS -D PARAM_HAS_ENVLIGHTS -D PARAM_HAS_IMAGEMAPS -D PARAM_IMAGEMAPS_PAGE_0 -D PARAM_IMAGEMAPS_COUNT=1 -D PARAM_HAS_BUMPMAPS -D PARAM_DEVICE_INDEX=1 -D PARAM_DEVICE_COUNT=2  -D PARAM_TASK_COUNT=1048576 -D PARAM_MAX_PATH_DEPTH=12 -D PARAM_RR_DEPTH=3 -D PARAM_RR_CAP=5.000000e-001f -D PARAM_RADIANCE_CLAMP_MAXVALUE=0.000000e+000f -D PARAM_PDF_CLAMP_VALUE=0.000000e+000f -D PARAM_IMAGE_FILTER_TYPE=2 -D PARAM_IMAGE_FILTER_WIDTH_X=2.000000e+000f -D PARAM_IMAGE_FILTER_WIDTH_Y=2.000000e+000f -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_X=1 -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_Y=1 -D PARAM_IMAGE_FILTER_GAUSSIAN_ALPHA=2.000000e+000f -D PARAM_SAMPLER_TYPE=0
+[LuxCore][8.765] [PathOCLBaseRenderThread::1] Compiling kernels 
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Kernels not cached
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling Film_Clear Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling Init Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_RT_NEXT_VERTEX Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_HIT_NOTHING Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_HIT_OBJECT Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_RT_DL Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_DL_ILLUMINATE Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_DL_SAMPLE_BSDF Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_GENERATE_NEXT_VERTEX_RAY Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_SPLAT_SAMPLE Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_NEXT_SAMPLE Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_GENERATE_CAMERA_RAY Kernel
+[LuxCore][14.328] [PathOCLBaseRenderThread::1] Kernels compilation time: 5562ms
+[Elapsed time:   1/120sec][Samples   22/0][Convergence 0.000000%][Avg. samples/sec  14.45M on 1769.8K tris]
+[Elapsed time:   2/120sec][Samples   22/0][Convergence 0.000000%][Avg. samples/sec  7.22M on 1769.8K tris]
+[Elapsed time:   3/120sec][Samples   45/0][Convergence 0.000000%][Avg. samples/sec  9.68M on 1769.8K tris]
+[Elapsed time:   4/120sec][Samples   45/0][Convergence 0.000000%][Avg. samples/sec  7.25M on 1769.8K tris]
+[Elapsed time:   5/120sec][Samples   57/0][Convergence 0.000000%][Avg. samples/sec  7.22M on 1769.8K tris]
+[Elapsed time:   6/120sec][Samples   68/0][Convergence 0.000000%][Avg. samples/sec  7.21M on 1769.8K tris]
+[Elapsed time:   7/120sec][Samples   68/0][Convergence 0.000000%][Avg. samples/sec  6.17M on 1769.8K tris]
+[Elapsed time:   8/120sec][Samples   91/0][Convergence 0.000000%][Avg. samples/sec  7.17M on 1769.8K tris]
+[Elapsed time:   9/120sec][Samples   91/0][Convergence 0.000000%][Avg. samples/sec  6.37M on 1769.8K tris]
+[Elapsed time:  10/120sec][Samples   91/0][Convergence 0.000000%][Avg. samples/sec  5.74M on 1769.8K tris]
+[Elapsed time:  11/120sec][Samples  113/0][Convergence 0.000000%][Avg. samples/sec  6.51M on 1769.8K tris]
+[Elapsed time:  12/120sec][Samples  113/0][Convergence 0.000000%][Avg. samples/sec  5.97M on 1769.8K tris]
+[Elapsed time:  13/120sec][Samples  124/0][Convergence 0.000000%][Avg. samples/sec  6.06M on 1769.8K tris]
+[Elapsed time:  14/120sec][Samples  136/0][Convergence 0.000000%][Avg. samples/sec  6.13M on 1769.8K tris]
+[Elapsed time:  15/120sec][Samples  136/0][Convergence 0.000000%][Avg. samples/sec  5.72M on 1769.8K tris]
+[Elapsed time:  16/120sec][Samples  158/0][Convergence 0.000000%][Avg. samples/sec  6.26M on 1769.8K tris]
+[Elapsed time:  17/120sec][Samples  158/0][Convergence 0.000000%][Avg. samples/sec  5.89M on 1769.8K tris]
+[Elapsed time:  18/120sec][Samples  170/0][Convergence 0.000000%][Avg. samples/sec  5.96M on 1769.8K tris]
+[Elapsed time:  19/120sec][Samples  181/0][Convergence 0.000000%][Avg. samples/sec  6.02M on 1769.8K tris]
+[Elapsed time:  20/120sec][Samples  181/0][Convergence 0.000000%][Avg. samples/sec  5.72M on 1769.8K tris]
+[Elapsed time:  21/120sec][Samples  204/0][Convergence 0.000000%][Avg. samples/sec  6.12M on 1769.8K tris]
+[Elapsed time:  22/120sec][Samples  204/0][Convergence 0.000000%][Avg. samples/sec  5.85M on 1769.8K tris]
+[Elapsed time:  23/120sec][Samples  204/0][Convergence 0.000000%][Avg. samples/sec  5.59M on 1769.8K tris]
+[Elapsed time:  24/120sec][Samples  226/0][Convergence 0.000000%][Avg. samples/sec  5.95M on 1769.8K tris]
+[Elapsed time:  25/120sec][Samples  226/0][Convergence 0.000000%][Avg. samples/sec  5.71M on 1769.8K tris]
+[Elapsed time:  26/120sec][Samples  249/0][Convergence 0.000000%][Avg. samples/sec  6.04M on 1769.8K tris]
+[Elapsed time:  27/120sec][Samples  249/0][Convergence 0.000000%][Avg. samples/sec  5.81M on 1769.8K tris]
+[Elapsed time:  28/120sec][Samples  249/0][Convergence 0.000000%][Avg. samples/sec  5.61M on 1769.8K tris]
+[Elapsed time:  29/120sec][Samples  271/0][Convergence 0.000000%][Avg. samples/sec  5.91M on 1769.8K tris]
+[Elapsed time:  30/120sec][Samples  271/0][Convergence 0.000000%][Avg. samples/sec  5.71M on 1769.8K tris]
+[Elapsed time:  31/120sec][Samples  283/0][Convergence 0.000000%][Avg. samples/sec  5.76M on 1769.8K tris]
+[Elapsed time:  32/120sec][Samples  294/0][Convergence 0.000000%][Avg. samples/sec  5.80M on 1769.8K tris]
+[Elapsed time:  33/120sec][Samples  294/0][Convergence 0.000000%][Avg. samples/sec  5.62M on 1769.8K tris]
+[Elapsed time:  34/120sec][Samples  317/0][Convergence 0.000000%][Avg. samples/sec  5.88M on 1769.8K tris]
+[Elapsed time:  35/120sec][Samples  317/0][Convergence 0.000000%][Avg. samples/sec  5.71M on 1769.8K tris]
+[Elapsed time:  36/120sec][Samples  317/0][Convergence 0.000000%][Avg. samples/sec  5.55M on 1769.8K tris]
+[Elapsed time:  37/120sec][Samples  339/0][Convergence 0.000000%][Avg. samples/sec  5.79M on 1769.8K tris]
+[Elapsed time:  38/120sec][Samples  339/0][Convergence 0.000000%][Avg. samples/sec  5.63M on 1769.8K tris]
+[Elapsed time:  39/120sec][Samples  362/0][Convergence 0.000000%][Avg. samples/sec  5.85M on 1769.8K tris]
+[Elapsed time:  40/120sec][Samples  362/0][Convergence 0.000000%][Avg. samples/sec  5.71M on 1769.8K tris]
+[Elapsed time:  41/120sec][Samples  362/0][Convergence 0.000000%][Avg. samples/sec  5.57M on 1769.8K tris]
+[Elapsed time:  42/120sec][Samples  384/0][Convergence 0.000000%][Avg. samples/sec  5.78M on 1769.8K tris]
+[Elapsed time:  43/120sec][Samples  384/0][Convergence 0.000000%][Avg. samples/sec  5.64M on 1769.8K tris]
+[Elapsed time:  44/120sec][Samples  396/0][Convergence 0.000000%][Avg. samples/sec  5.67M on 1769.8K tris]
+[Elapsed time:  45/120sec][Samples  407/0][Convergence 0.000000%][Avg. samples/sec  5.71M on 1769.8K tris]
+[Elapsed time:  46/120sec][Samples  407/0][Convergence 0.000000%][Avg. samples/sec  5.58M on 1769.8K tris]
+[Elapsed time:  47/120sec][Samples  430/0][Convergence 0.000000%][Avg. samples/sec  5.77M on 1769.8K tris]
+[Elapsed time:  48/120sec][Samples  430/0][Convergence 0.000000%][Avg. samples/sec  5.65M on 1769.8K tris]
+[Elapsed time:  49/120sec][Samples  430/0][Convergence 0.000000%][Avg. samples/sec  5.53M on 1769.8K tris]
+[Elapsed time:  50/120sec][Samples  452/0][Convergence 0.000000%][Avg. samples/sec  5.71M on 1769.8K tris]
+[Elapsed time:  51/120sec][Samples  452/0][Convergence 0.000000%][Avg. samples/sec  5.59M on 1769.8K tris]
+[Elapsed time:  52/120sec][Samples  475/0][Convergence 0.000000%][Avg. samples/sec  5.76M on 1769.8K tris]
+[Elapsed time:  53/120sec][Samples  475/0][Convergence 0.000000%][Avg. samples/sec  5.65M on 1769.8K tris]
+[Elapsed time:  54/120sec][Samples  475/0][Convergence 0.000000%][Avg. samples/sec  5.55M on 1769.8K tris]
+[Elapsed time:  55/120sec][Samples  497/0][Convergence 0.000000%][Avg. samples/sec  5.70M on 1769.8K tris]
+[Elapsed time:  56/120sec][Samples  497/0][Convergence 0.000000%][Avg. samples/sec  5.60M on 1769.8K tris]
+[Elapsed time:  57/120sec][Samples  520/0][Convergence 0.000000%][Avg. samples/sec  5.75M on 1769.8K tris]
+[Elapsed time:  58/120sec][Samples  520/0][Convergence 0.000000%][Avg. samples/sec  5.65M on 1769.8K tris]
+[Elapsed time:  59/120sec][Samples  520/0][Convergence 0.000000%][Avg. samples/sec  5.56M on 1769.8K tris]
+[Elapsed time:  60/120sec][Samples  543/0][Convergence 0.000000%][Avg. samples/sec  5.70M on 1769.8K tris]
+[Elapsed time:  61/120sec][Samples  543/0][Convergence 0.000000%][Avg. samples/sec  5.61M on 1769.8K tris]
+[Elapsed time:  62/120sec][Samples  543/0][Convergence 0.000000%][Avg. samples/sec  5.52M on 1769.8K tris]
+[Elapsed time:  64/120sec][Samples  561/0][Convergence 0.000000%][Avg. samples/sec  5.62M on 1769.8K tris]
+[Elapsed time:  65/120sec][Samples  561/0][Convergence 0.000000%][Avg. samples/sec  5.53M on 1769.8K tris]
+[Elapsed time:  66/120sec][Samples  580/0][Convergence 0.000000%][Avg. samples/sec  5.62M on 1769.8K tris]
+[Elapsed time:  67/120sec][Samples  580/0][Convergence 0.000000%][Avg. samples/sec  5.54M on 1769.8K tris]
+[Elapsed time:  68/120sec][Samples  580/0][Convergence 0.000000%][Avg. samples/sec  5.45M on 1769.8K tris]
+[Elapsed time:  69/120sec][Samples  598/0][Convergence 0.000000%][Avg. samples/sec  5.55M on 1769.8K tris]
+[Elapsed time:  70/120sec][Samples  598/0][Convergence 0.000000%][Avg. samples/sec  5.47M on 1769.8K tris]
+[Elapsed time:  71/120sec][Samples  609/0][Convergence 0.000000%][Avg. samples/sec  5.49M on 1769.8K tris]
+[Elapsed time:  72/120sec][Samples  617/0][Convergence 0.000000%][Avg. samples/sec  5.47M on 1769.8K tris]
+[Elapsed time:  73/120sec][Samples  617/0][Convergence 0.000000%][Avg. samples/sec  5.40M on 1769.8K tris]
+[Elapsed time:  74/120sec][Samples  635/0][Convergence 0.000000%][Avg. samples/sec  5.48M on 1769.8K tris]
+[Elapsed time:  75/120sec][Samples  635/0][Convergence 0.000000%][Avg. samples/sec  5.41M on 1769.8K tris]
+[Elapsed time:  76/120sec][Samples  635/0][Convergence 0.000000%][Avg. samples/sec  5.34M on 1769.8K tris]
+[Elapsed time:  77/120sec][Samples  654/0][Convergence 0.000000%][Avg. samples/sec  5.42M on 1769.8K tris]
+[Elapsed time:  78/120sec][Samples  654/0][Convergence 0.000000%][Avg. samples/sec  5.35M on 1769.8K tris]
+[Elapsed time:  79/120sec][Samples  672/0][Convergence 0.000000%][Avg. samples/sec  5.43M on 1769.8K tris]
+[Elapsed time:  80/120sec][Samples  672/0][Convergence 0.000000%][Avg. samples/sec  5.36M on 1769.8K tris]
+[Elapsed time:  81/120sec][Samples  672/0][Convergence 0.000000%][Avg. samples/sec  5.30M on 1769.8K tris]
+[Elapsed time:  82/120sec][Samples  691/0][Convergence 0.000000%][Avg. samples/sec  5.37M on 1769.8K tris]
+[Elapsed time:  83/120sec][Samples  691/0][Convergence 0.000000%][Avg. samples/sec  5.31M on 1769.8K tris]
+[Elapsed time:  84/120sec][Samples  702/0][Convergence 0.000000%][Avg. samples/sec  5.33M on 1769.8K tris]
+[Elapsed time:  85/120sec][Samples  709/0][Convergence 0.000000%][Avg. samples/sec  5.32M on 1769.8K tris]
+[Elapsed time:  86/120sec][Samples  709/0][Convergence 0.000000%][Avg. samples/sec  5.26M on 1769.8K tris]
+[Elapsed time:  87/120sec][Samples  728/0][Convergence 0.000000%][Avg. samples/sec  5.33M on 1769.8K tris]
+[Elapsed time:  88/120sec][Samples  728/0][Convergence 0.000000%][Avg. samples/sec  5.27M on 1769.8K tris]
+[Elapsed time:  89/120sec][Samples  739/0][Convergence 0.000000%][Avg. samples/sec  5.29M on 1769.8K tris]
+[Elapsed time:  90/120sec][Samples  746/0][Convergence 0.000000%][Avg. samples/sec  5.28M on 1769.8K tris]
+[Elapsed time:  91/120sec][Samples  746/0][Convergence 0.000000%][Avg. samples/sec  5.23M on 1769.8K tris]
+[Elapsed time:  92/120sec][Samples  765/0][Convergence 0.000000%][Avg. samples/sec  5.30M on 1769.8K tris]
+[Elapsed time:  93/120sec][Samples  765/0][Convergence 0.000000%][Avg. samples/sec  5.24M on 1769.8K tris]
+[Elapsed time:  94/120sec][Samples  765/0][Convergence 0.000000%][Avg. samples/sec  5.18M on 1769.8K tris]
+[Elapsed time:  95/120sec][Samples  783/0][Convergence 0.000000%][Avg. samples/sec  5.25M on 1769.8K tris]
+[Elapsed time:  96/120sec][Samples  783/0][Convergence 0.000000%][Avg. samples/sec  5.20M on 1769.8K tris]
+[Elapsed time:  97/120sec][Samples  794/0][Convergence 0.000000%][Avg. samples/sec  5.22M on 1769.8K tris]
+[Elapsed time:  98/120sec][Samples  802/0][Convergence 0.000000%][Avg. samples/sec  5.21M on 1769.8K tris]
+[Elapsed time:  99/120sec][Samples  802/0][Convergence 0.000000%][Avg. samples/sec  5.15M on 1769.8K tris]
+[Elapsed time: 100/120sec][Samples  820/0][Convergence 0.000000%][Avg. samples/sec  5.22M on 1769.8K tris]
+[Elapsed time: 101/120sec][Samples  820/0][Convergence 0.000000%][Avg. samples/sec  5.17M on 1769.8K tris]
+[Elapsed time: 102/120sec][Samples  831/0][Convergence 0.000000%][Avg. samples/sec  5.19M on 1769.8K tris]
+[Elapsed time: 103/120sec][Samples  839/0][Convergence 0.000000%][Avg. samples/sec  5.18M on 1769.8K tris]
+[Elapsed time: 104/120sec][Samples  839/0][Convergence 0.000000%][Avg. samples/sec  5.13M on 1769.8K tris]
+[Elapsed time: 105/120sec][Samples  857/0][Convergence 0.000000%][Avg. samples/sec  5.19M on 1769.8K tris]
+[Elapsed time: 106/120sec][Samples  857/0][Convergence 0.000000%][Avg. samples/sec  5.14M on 1769.8K tris]
+[Elapsed time: 107/120sec][Samples  857/0][Convergence 0.000000%][Avg. samples/sec  5.10M on 1769.8K tris]
+[Elapsed time: 108/120sec][Samples  876/0][Convergence 0.000000%][Avg. samples/sec  5.16M on 1769.8K tris]
+[Elapsed time: 109/120sec][Samples  876/0][Convergence 0.000000%][Avg. samples/sec  5.11M on 1769.8K tris]
+[Elapsed time: 110/120sec][Samples  887/0][Convergence 0.000000%][Avg. samples/sec  5.13M on 1769.8K tris]
+[Elapsed time: 111/120sec][Samples  894/0][Convergence 0.000000%][Avg. samples/sec  5.12M on 1769.8K tris]
+[Elapsed time: 112/120sec][Samples  894/0][Convergence 0.000000%][Avg. samples/sec  5.08M on 1769.8K tris]
+[Elapsed time: 113/120sec][Samples  913/0][Convergence 0.000000%][Avg. samples/sec  5.14M on 1769.8K tris]
+[Elapsed time: 114/120sec][Samples  913/0][Convergence 0.000000%][Avg. samples/sec  5.09M on 1769.8K tris]
+[Elapsed time: 115/120sec][Samples  924/0][Convergence 0.000000%][Avg. samples/sec  5.11M on 1769.8K tris]
+[Elapsed time: 116/120sec][Samples  931/0][Convergence 0.000000%][Avg. samples/sec  5.10M on 1769.8K tris]
+[Elapsed time: 117/120sec][Samples  931/0][Convergence 0.000000%][Avg. samples/sec  5.06M on 1769.8K tris]
+[Elapsed time: 118/120sec][Samples  950/0][Convergence 0.000000%][Avg. samples/sec  5.12M on 1769.8K tris]
+[Elapsed time: 119/120sec][Samples  950/0][Convergence 0.000000%][Avg. samples/sec  5.07M on 1769.8K tris]
+[LuxCore][135.859] Outputting film: image.png type: 2
+[LuxCore][136.000] Done.

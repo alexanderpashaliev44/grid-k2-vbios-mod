@@ -1,0 +1,210 @@
+﻿Blender 2.93.18 (hash cb886aba06d5 built 2023-05-22 23:36:57)
+Read blend: <benchmarks>/bmw27/bmw27_gpu.blend
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Light
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Floor
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | carShell.001
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | taillight
+Fra:1 Mem:72.30M (Peak 72.31M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Window
+Fra:1 Mem:72.43M (Peak 72.43M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | exhaust
+Fra:1 Mem:72.59M (Peak 72.59M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | LowerIntake
+Fra:1 Mem:73.14M (Peak 73.14M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | kidneyBars
+Fra:1 Mem:73.42M (Peak 73.42M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsReflector
+Fra:1 Mem:73.69M (Peak 73.69M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SideMirror
+Fra:1 Mem:73.85M (Peak 73.85M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Cube
+Fra:1 Mem:80.07M (Peak 80.07M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | brakeAssembly
+Fra:1 Mem:83.46M (Peak 83.46M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireBolts
+Fra:1 Mem:86.60M (Peak 86.73M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRubber
+Fra:1 Mem:93.04M (Peak 94.64M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRoundel
+Fra:1 Mem:93.40M (Peak 94.91M) | Time:00:00.33 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRim
+Fra:1 Mem:101.66M (Peak 106.21M) | Time:00:00.52 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:80.64M (Peak 106.21M) | Time:00:00.52 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading sidewall.jpg
+Fra:1 Mem:80.64M (Peak 106.21M) | Time:00:00.52 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading plate.PNG
+Fra:1 Mem:80.64M (Peak 106.21M) | Time:00:00.52 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading brake.jpg
+Fra:1 Mem:131.82M (Peak 279.42M) | Time:00:00.89 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:131.82M (Peak 279.42M) | Time:00:00.89 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:131.82M (Peak 279.42M) | Time:00:01.01 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:131.82M (Peak 279.42M) | Time:00:01.01 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:132.33M (Peak 279.42M) | Time:00:01.02 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Procedurals
+Fra:1 Mem:132.33M (Peak 279.42M) | Time:00:01.02 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:132.33M (Peak 279.42M) | Time:00:01.02 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:132.33M (Peak 279.42M) | Time:00:01.02 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:132.33M (Peak 279.42M) | Time:00:01.02 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:132.33M (Peak 279.42M) | Time:00:01.02 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:132.35M (Peak 279.42M) | Time:00:01.02 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:132.35M (Peak 279.42M) | Time:00:01.02 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:132.35M (Peak 279.42M) | Time:00:01.02 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:132.35M (Peak 279.42M) | Time:00:01.02 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:139.05M (Peak 279.42M) | Time:00:01.03 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:149.62M (Peak 279.42M) | Time:00:01.03 | Mem:66.29M, Peak:66.29M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:149.61M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.004 2/33 | Building BVH
+Fra:1 Mem:149.61M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Plane 33/33 | Building BVH
+Fra:1 Mem:149.61M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.001 18/33 | Building BVH
+Fra:1 Mem:149.61M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Circle.003 29/33 | Building BVH
+Fra:1 Mem:149.61M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cylinder 30/33 | Building BVH
+Fra:1 Mem:150.21M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.012 1/33 | Building BVH
+Fra:1 Mem:150.58M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Building BVH
+Fra:1 Mem:177.83M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Packing BVH triangles and strands
+Fra:1 Mem:177.83M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Packing BVH nodes
+Fra:1 Mem:177.83M (Peak 279.42M) | Time:00:01.05 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH
+Fra:1 Mem:180.39M (Peak 279.42M) | Time:00:01.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:180.39M (Peak 279.42M) | Time:00:01.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:189.71M (Peak 279.42M) | Time:00:01.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:190.18M (Peak 279.42M) | Time:00:01.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:195.56M (Peak 279.42M) | Time:00:01.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:195.58M (Peak 279.42M) | Time:00:01.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:195.70M (Peak 279.42M) | Time:00:01.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:195.73M (Peak 279.42M) | Time:00:01.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:196.87M (Peak 279.42M) | Time:00:01.08 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:196.90M (Peak 279.42M) | Time:00:01.08 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:197.75M (Peak 279.42M) | Time:00:01.08 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:197.77M (Peak 279.42M) | Time:00:01.08 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:207.64M (Peak 279.42M) | Time:00:01.17 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:207.77M (Peak 279.42M) | Time:00:01.17 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:207.94M (Peak 279.42M) | Time:00:01.19 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:208.03M (Peak 279.42M) | Time:00:01.19 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:215.74M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:215.97M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:215.64M (Peak 279.42M) | Time:00:01.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:215.80M (Peak 279.42M) | Time:00:01.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:217.29M (Peak 279.42M) | Time:00:01.27 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:217.65M (Peak 279.42M) | Time:00:01.27 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:218.57M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 76%, duplicates 10%
+Fra:1 Mem:218.58M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 89%, duplicates 26%
+Fra:1 Mem:218.58M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 92%, duplicates 0%
+Fra:1 Mem:218.58M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 85%, duplicates 8%
+Fra:1 Mem:218.57M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 74%, duplicates 18%
+Fra:1 Mem:218.70M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 81%, duplicates 0%
+Fra:1 Mem:218.53M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 73%, duplicates 11%
+Fra:1 Mem:218.54M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 51%, duplicates 0%
+Fra:1 Mem:218.54M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 35%, duplicates 1%
+Fra:1 Mem:218.54M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 51%, duplicates 0%
+Fra:1 Mem:218.53M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 21%, duplicates 0%
+Fra:1 Mem:218.23M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 23%, duplicates 1%
+Fra:1 Mem:219.06M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 1%, duplicates 1%
+Fra:1 Mem:219.13M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 5%, duplicates 2%
+Fra:1 Mem:219.15M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 89%, duplicates 32%
+Fra:1 Mem:219.13M (Peak 279.42M) | Time:00:01.31 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 2%, duplicates 0%
+Fra:1 Mem:219.20M (Peak 279.42M) | Time:00:01.31 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 1%, duplicates 1%
+Fra:1 Mem:222.58M (Peak 279.42M) | Time:00:01.33 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 1%
+Fra:1 Mem:219.25M (Peak 279.42M) | Time:00:01.35 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:219.47M (Peak 279.42M) | Time:00:01.35 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:219.06M (Peak 279.42M) | Time:00:01.35 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:219.41M (Peak 279.42M) | Time:00:01.35 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.14M (Peak 279.42M) | Time:00:01.40 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 0%
+Fra:1 Mem:220.89M (Peak 279.42M) | Time:00:01.41 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.43M (Peak 279.42M) | Time:00:01.41 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.23M (Peak 279.42M) | Time:00:01.43 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:220.91M (Peak 279.42M) | Time:00:01.43 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.92M (Peak 279.42M) | Time:00:01.43 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.68M (Peak 279.42M) | Time:00:01.43 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.04M (Peak 279.42M) | Time:00:01.47 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.46M (Peak 279.42M) | Time:00:01.47 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.70M (Peak 279.42M) | Time:00:01.48 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.05M (Peak 279.42M) | Time:00:01.48 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:222.11M (Peak 279.42M) | Time:00:01.48 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 0%
+Fra:1 Mem:220.98M (Peak 279.42M) | Time:00:01.49 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.62M (Peak 279.42M) | Time:00:01.49 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.67M (Peak 279.42M) | Time:00:01.51 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:220.94M (Peak 279.42M) | Time:00:01.51 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.74M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.02M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.79M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 97%, duplicates 2%
+Fra:1 Mem:220.93M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 96%, duplicates 4%
+Fra:1 Mem:220.76M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 66%, duplicates 6%
+Fra:1 Mem:220.57M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 42%, duplicates 9%
+Fra:1 Mem:220.86M (Peak 279.42M) | Time:00:01.56 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 16%, duplicates 0%
+Fra:1 Mem:221.14M (Peak 279.42M) | Time:00:01.56 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 9%, duplicates 1%
+Fra:1 Mem:221.96M (Peak 279.42M) | Time:00:01.58 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 27%, duplicates 4%
+Fra:1 Mem:221.29M (Peak 279.42M) | Time:00:01.60 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.52M (Peak 279.42M) | Time:00:01.60 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.38M (Peak 279.42M) | Time:00:01.64 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.20M (Peak 279.42M) | Time:00:01.64 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.14M (Peak 279.42M) | Time:00:01.65 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 27%, duplicates 11%
+Fra:1 Mem:220.58M (Peak 279.42M) | Time:00:01.66 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.08M (Peak 279.42M) | Time:00:01.66 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.18M (Peak 279.42M) | Time:00:01.73 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.78M (Peak 279.42M) | Time:00:01.73 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 31%, duplicates 13%
+Fra:1 Mem:221.79M (Peak 279.42M) | Time:00:01.73 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.53M (Peak 279.42M) | Time:00:01.80 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 93%, duplicates 18%
+Fra:1 Mem:220.57M (Peak 279.42M) | Time:00:01.81 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 50%, duplicates 1%
+Fra:1 Mem:220.63M (Peak 279.42M) | Time:00:01.81 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 56%, duplicates 1%
+Fra:1 Mem:218.77M (Peak 279.42M) | Time:00:01.82 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:220.11M (Peak 279.42M) | Time:00:01.82 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:219.82M (Peak 279.42M) | Time:00:01.83 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 59%, duplicates 7%
+Fra:1 Mem:219.95M (Peak 279.42M) | Time:00:01.90 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 64%, duplicates 24%
+Fra:1 Mem:218.07M (Peak 279.42M) | Time:00:01.98 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 78%, duplicates 28%
+Fra:1 Mem:213.09M (Peak 279.42M) | Time:00:02.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:215.74M (Peak 279.42M) | Time:00:02.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:212.64M (Peak 279.42M) | Time:00:02.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 95%, duplicates 2%
+Fra:1 Mem:212.65M (Peak 279.42M) | Time:00:02.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 99%, duplicates 2%
+Fra:1 Mem:205.90M (Peak 279.42M) | Time:00:02.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:209.73M (Peak 279.42M) | Time:00:02.08 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:205.81M (Peak 279.42M) | Time:00:02.08 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 98%, duplicates 10%
+Fra:1 Mem:204.07M (Peak 279.42M) | Time:00:02.10 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:205.24M (Peak 279.42M) | Time:00:02.10 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:199.57M (Peak 279.42M) | Time:00:02.11 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:202.55M (Peak 279.42M) | Time:00:02.11 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:193.97M (Peak 279.42M) | Time:00:02.12 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:197.41M (Peak 279.42M) | Time:00:02.12 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:192.12M (Peak 279.42M) | Time:00:02.15 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:193.16M (Peak 279.42M) | Time:00:02.15 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:192.95M (Peak 279.42M) | Time:00:02.15 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:192.95M (Peak 279.42M) | Time:00:02.15 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:192.96M (Peak 279.42M) | Time:00:02.15 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Packing BVH triangles and strands
+Fra:1 Mem:192.96M (Peak 279.42M) | Time:00:02.15 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Packing BVH nodes
+Fra:1 Mem:279.65M (Peak 279.65M) | Time:00:02.18 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:281.33M (Peak 281.33M) | Time:00:02.22 | Mem:120.19M, Peak:120.19M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:297.06M (Peak 297.06M) | Time:00:02.23 | Mem:120.19M, Peak:120.19M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:295.39M (Peak 297.06M) | Time:00:02.25 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:295.39M (Peak 297.06M) | Time:00:02.25 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:295.39M (Peak 297.06M) | Time:00:02.25 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:295.39M (Peak 297.06M) | Time:00:02.25 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:295.39M (Peak 297.06M) | Time:00:02.25 | Mem:136.18M, Peak:136.18M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:295.39M (Peak 297.06M) | Time:00:02.25 | Mem:136.18M, Peak:136.18M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:295.78M (Peak 297.06M) | Time:00:02.25 | Mem:136.57M, Peak:136.57M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:297.19M (Peak 297.19M) | Time:00:02.26 | Mem:137.98M, Peak:137.98M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:297.19M (Peak 297.45M) | Time:00:02.26 | Mem:137.73M, Peak:137.98M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:297.19M (Peak 297.45M) | Time:00:02.26 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:297.19M (Peak 297.45M) | Time:00:02.26 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:297.19M (Peak 297.45M) | Time:00:02.26 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Device | Writing constant memory | Compiling render kernels
+Fra:1 Mem:297.19M (Peak 297.45M) | Time:00:02.26 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:297.19M (Peak 297.45M) | Time:00:02.26 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 0/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:00:44.95 | Remaining:02:28.92 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 1/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:00:58.27 | Remaining:02:21.42 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 2/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:01:26.30 | Remaining:01:45.52 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 3/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:01:39.59 | Remaining:01:34.25 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 4/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:02:15.84 | Remaining:00:59.44 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 5/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:02:29.64 | Remaining:00:43.11 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 6/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:02:45.48 | Remaining:00:13.76 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 7/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:02:51.10 | Remaining:00:07.94 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 8/12 Tiles
+Fra:1 Mem:299.19M (Peak 303.70M) | Time:02:52.54 | Remaining:00:04.59 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 9/12 Tiles
+Fra:1 Mem:297.41M (Peak 303.70M) | Time:02:53.14 | Remaining:00:03.21 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 10/12 Tiles
+Fra:1 Mem:297.36M (Peak 303.70M) | Time:02:53.99 | Remaining:00:00.60 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 11/12 Tiles
+Fra:1 Mem:297.19M (Peak 303.70M) | Time:02:54.43 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 12/12 Tiles
+Fra:1 Mem:297.19M (Peak 303.70M) | Time:02:54.43 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Finished
+Fra:1 Mem:41.31M (Peak 303.70M) | Time:02:54.51 | Compositing
+Fra:1 Mem:45.22M (Peak 303.70M) | Time:02:54.52 | Compositing | Determining resolution
+Fra:1 Mem:45.22M (Peak 303.70M) | Time:02:54.52 | Compositing | Initializing execution
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.82 | Compositing | Tile 1-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.82 | Compositing | Tile 2-12
+Fra:1 Mem:88.80M (Peak 303.70M) Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.82 | Compositing | Tile 3-12| Time:02:54.82 | Compositing | Tile 4-12
+
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.84 | Compositing | Tile 5-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.85 | Compositing | Tile 6-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.86 | Compositing | Tile 7-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.86 | Compositing | Tile 8-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.86 | Compositing | Tile 9-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.87 | Compositing | Tile 10-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.87 | Compositing | Tile 11-12
+Fra:1 Mem:88.80M (Peak 303.70M) | Time:02:54.87 | Compositing | Tile 12-12
+Fra:1 Mem:88.74M (Peak 303.70M) | Time:02:54.87 | Compositing | De-initializing execution
+Saved: '<logs>/bmw27_stock_745mhz_2x_K2_CUDA_0001.png'
+ Time: 02:56.01 (Saving: 00:01.14)
+
+CYCLES_DEV: CUDA GRID K2 (Display)
+CYCLES_DEV: CUDA GRID K2 (Display)
+CYCLES_DEV: CPU Intel Xeon CPU E5-2698 v3 @ 2.30GHz
+ENABLED_K2_COUNT: 2
+
+Blender quit
+

@@ -1,0 +1,553 @@
+﻿Blender 2.93.18 (hash cb886aba06d5 built 2023-05-22 23:36:57)
+Read blend: <benchmarks>/bmw27/bmw27_gpu.blend
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Light
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Floor
+Fra:1 Mem:70.68M (Peak 71.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | RoundelBack
+Fra:1 Mem:70.69M (Peak 71.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | MStreak
+Fra:1 Mem:70.86M (Peak 71.00M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsLid
+Fra:1 Mem:71.28M (Peak 71.28M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsGlass
+Fra:1 Mem:71.48M (Peak 71.48M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | trimming
+Fra:1 Mem:71.69M (Peak 71.69M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | lightsInterior2
+Fra:1 Mem:71.79M (Peak 71.79M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SideMirror
+Fra:1 Mem:72.07M (Peak 72.07M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Cube
+Fra:1 Mem:79.87M (Peak 79.87M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | brakeAssembly
+Fra:1 Mem:82.74M (Peak 82.74M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireBolts
+Fra:1 Mem:85.92M (Peak 85.92M) | Time:00:00.25 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRubber
+Fra:1 Mem:93.04M (Peak 94.64M) | Time:00:00.27 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRoundel
+Fra:1 Mem:93.40M (Peak 94.91M) | Time:00:00.28 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | TireRim
+Fra:1 Mem:101.65M (Peak 106.21M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:80.64M (Peak 106.21M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading sidewall.jpg
+Fra:1 Mem:80.64M (Peak 106.21M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading plate.PNG
+Fra:1 Mem:80.64M (Peak 106.21M) | Time:00:00.47 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Images | Loading brake.jpg
+Fra:1 Mem:131.81M (Peak 279.42M) | Time:00:00.87 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:131.81M (Peak 279.42M) | Time:00:00.87 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:131.81M (Peak 279.42M) | Time:00:00.95 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:131.81M (Peak 279.42M) | Time:00:00.95 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:132.32M (Peak 279.42M) | Time:00:00.97 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Procedurals
+Fra:1 Mem:132.32M (Peak 279.42M) | Time:00:00.97 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:132.32M (Peak 279.42M) | Time:00:00.97 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:132.32M (Peak 279.42M) | Time:00:00.97 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:132.32M (Peak 279.42M) | Time:00:00.97 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:132.32M (Peak 279.42M) | Time:00:00.97 | Mem:66.26M, Peak:66.26M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:132.34M (Peak 279.42M) | Time:00:00.97 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:132.34M (Peak 279.42M) | Time:00:00.97 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:132.34M (Peak 279.42M) | Time:00:00.97 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:132.34M (Peak 279.42M) | Time:00:00.97 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:139.04M (Peak 279.42M) | Time:00:00.98 | Mem:66.28M, Peak:66.28M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:149.61M (Peak 279.42M) | Time:00:00.98 | Mem:66.29M, Peak:66.29M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:149.60M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.004 2/33 | Building BVH
+Fra:1 Mem:149.60M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.009 12/33 | Building BVH
+Fra:1 Mem:149.60M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.002 17/33 | Building BVH
+Fra:1 Mem:149.60M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cylinder 30/33 | Building BVH
+Fra:1 Mem:149.60M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Cube.012 1/33 | Building BVH
+Fra:1 Mem:149.62M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.018 23/33 | Building BVH
+Fra:1 Mem:154.78M (Peak 279.42M) | Time:00:00.99 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Building BVH
+Fra:1 Mem:173.09M (Peak 279.42M) | Time:00:01.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Packing BVH triangles and strands
+Fra:1 Mem:173.33M (Peak 279.42M) | Time:00:01.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.030 31/33 | Packing BVH nodes
+Fra:1 Mem:174.71M (Peak 279.42M) | Time:00:01.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH
+Fra:1 Mem:174.91M (Peak 279.42M) | Time:00:01.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:174.91M (Peak 279.42M) | Time:00:01.00 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:188.94M (Peak 279.42M) | Time:00:01.01 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH
+Fra:1 Mem:189.18M (Peak 279.42M) | Time:00:01.01 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:189.20M (Peak 279.42M) | Time:00:01.01 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:189.43M (Peak 279.42M) | Time:00:01.02 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:189.45M (Peak 279.42M) | Time:00:01.02 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:190.55M (Peak 279.42M) | Time:00:01.02 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH
+Fra:1 Mem:194.31M (Peak 279.42M) | Time:00:01.03 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:194.34M (Peak 279.42M) | Time:00:01.03 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:198.26M (Peak 279.42M) | Time:00:01.04 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:198.28M (Peak 279.42M) | Time:00:01.04 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:198.82M (Peak 279.42M) | Time:00:01.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:198.85M (Peak 279.42M) | Time:00:01.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:201.19M (Peak 279.42M) | Time:00:01.11 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:201.27M (Peak 279.42M) | Time:00:01.11 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:213.82M (Peak 279.42M) | Time:00:01.20 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:213.93M (Peak 279.42M) | Time:00:01.20 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:213.97M (Peak 279.42M) | Time:00:01.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:214.19M (Peak 279.42M) | Time:00:01.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:214.75M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 82%, duplicates 0%
+Fra:1 Mem:214.75M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 86%, duplicates 21%
+Fra:1 Mem:214.75M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 64%, duplicates 7%
+Fra:1 Mem:216.38M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 87%, duplicates 0%
+Fra:1 Mem:216.38M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 63%, duplicates 9%
+Fra:1 Mem:213.96M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 80%, duplicates 26%
+Fra:1 Mem:213.80M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 38%, duplicates 0%
+Fra:1 Mem:213.80M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 66%, duplicates 17%
+Fra:1 Mem:213.82M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 25%, duplicates 0%
+Fra:1 Mem:213.89M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 43%, duplicates 18%
+Fra:1 Mem:213.90M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 33%, duplicates 1%
+Fra:1 Mem:213.67M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 20%, duplicates 0%
+Fra:1 Mem:213.68M (Peak 279.42M) | Time:00:01.24 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 95%, duplicates 0%
+Fra:1 Mem:213.76M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 81%, duplicates 10%
+Fra:1 Mem:213.83M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 30%, duplicates 0%
+Fra:1 Mem:213.61M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 14%, duplicates 0%
+Fra:1 Mem:213.77M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 46%, duplicates 18%
+Fra:1 Mem:213.96M (Peak 279.42M) | Time:00:01.25 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 5%, duplicates 2%
+Fra:1 Mem:213.25M (Peak 279.42M) | Time:00:01.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:213.51M (Peak 279.42M) | Time:00:01.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:212.70M (Peak 279.42M) | Time:00:01.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:213.07M (Peak 279.42M) | Time:00:01.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:213.36M (Peak 279.42M) | Time:00:01.28 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:213.40M (Peak 279.42M) | Time:00:01.28 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:213.30M (Peak 279.42M) | Time:00:01.29 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 1%
+Fra:1 Mem:214.76M (Peak 279.42M) | Time:00:01.30 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 0%
+Fra:1 Mem:214.62M (Peak 279.42M) | Time:00:01.31 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:214.97M (Peak 279.42M) | Time:00:01.31 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:217.80M (Peak 279.42M) | Time:00:01.31 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 0%
+Fra:1 Mem:217.40M (Peak 279.42M) | Time:00:01.33 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:217.75M (Peak 279.42M) | Time:00:01.33 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:219.76M (Peak 279.42M) | Time:00:01.38 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:219.97M (Peak 279.42M) | Time:00:01.38 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.01M (Peak 279.42M) | Time:00:01.42 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.52M (Peak 279.42M) | Time:00:01.42 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.42M (Peak 279.42M) | Time:00:01.43 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.93M (Peak 279.42M) | Time:00:01.44 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.81M (Peak 279.42M) | Time:00:01.45 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.87M (Peak 279.42M) | Time:00:01.45 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:222.47M (Peak 279.42M) | Time:00:01.49 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 97%, duplicates 0%
+Fra:1 Mem:222.43M (Peak 279.42M) | Time:00:01.49 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 79%, duplicates 0%
+Fra:1 Mem:222.39M (Peak 279.42M) | Time:00:01.49 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 64%, duplicates 1%
+Fra:1 Mem:222.43M (Peak 279.42M) | Time:00:01.49 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 74%, duplicates 2%
+Fra:1 Mem:221.72M (Peak 279.42M) | Time:00:01.50 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:222.05M (Peak 279.42M) | Time:00:01.50 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:222.21M (Peak 279.42M) | Time:00:01.50 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 89%, duplicates 2%
+Fra:1 Mem:222.03M (Peak 279.42M) | Time:00:01.50 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 90%, duplicates 32%
+Fra:1 Mem:222.08M (Peak 279.42M) | Time:00:01.50 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 56%, duplicates 13%
+Fra:1 Mem:222.36M (Peak 279.42M) | Time:00:01.53 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:222.71M (Peak 279.42M) | Time:00:01.53 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:223.12M (Peak 279.42M) | Time:00:01.54 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 10%, duplicates 1%
+Fra:1 Mem:223.16M (Peak 279.42M) | Time:00:01.54 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 11%, duplicates 3%
+Fra:1 Mem:222.65M (Peak 279.42M) | Time:00:01.55 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 20%, duplicates 2%
+Fra:1 Mem:222.54M (Peak 279.42M) | Time:00:01.56 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 9%, duplicates 0%
+Fra:1 Mem:221.67M (Peak 279.42M) | Time:00:01.61 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:222.26M (Peak 279.42M) | Time:00:01.61 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.18M (Peak 279.42M) | Time:00:01.64 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.91M (Peak 279.42M) | Time:00:01.64 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:221.52M (Peak 279.42M) | Time:00:01.66 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:221.93M (Peak 279.42M) | Time:00:01.66 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.30M (Peak 279.42M) | Time:00:01.72 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:220.83M (Peak 279.42M) | Time:00:01.72 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:219.33M (Peak 279.42M) | Time:00:01.73 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:220.27M (Peak 279.42M) | Time:00:01.73 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.00M (Peak 279.42M) | Time:00:01.74 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:220.53M (Peak 279.42M) | Time:00:01.74 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:220.99M (Peak 279.42M) | Time:00:01.75 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 98%, duplicates 19%
+Fra:1 Mem:219.57M (Peak 279.42M) | Time:00:01.79 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 36%, duplicates 1%
+Fra:1 Mem:219.42M (Peak 279.42M) | Time:00:01.79 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 61%, duplicates 7%
+Fra:1 Mem:219.37M (Peak 279.42M) | Time:00:01.80 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 70%, duplicates 6%
+Fra:1 Mem:219.60M (Peak 279.42M) | Time:00:01.81 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 52%, duplicates 2%
+Fra:1 Mem:216.03M (Peak 279.42M) | Time:00:01.95 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:219.38M (Peak 279.42M) | Time:00:01.95 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 0%, duplicates 0%
+Fra:1 Mem:219.59M (Peak 279.42M) | Time:00:01.95 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:216.33M (Peak 279.42M) | Time:00:02.04 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 95%, duplicates 2%
+Fra:1 Mem:216.19M (Peak 279.42M) | Time:00:02.04 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 87%, duplicates 9%
+Fra:1 Mem:209.76M (Peak 279.42M) | Time:00:02.06 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:212.92M (Peak 279.42M) | Time:00:02.07 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:202.29M (Peak 279.42M) | Time:00:02.13 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:203.48M (Peak 279.42M) | Time:00:02.13 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:203.48M (Peak 279.42M) | Time:00:02.13 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:206.83M (Peak 279.42M) | Time:00:02.13 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:192.23M (Peak 279.42M) | Time:00:02.16 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:198.16M (Peak 279.42M) | Time:00:02.16 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:193.50M (Peak 279.42M) | Time:00:02.20 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Building BVH 94%, duplicates 39%
+Fra:1 Mem:191.96M (Peak 279.42M) | Time:00:02.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH triangles and strands
+Fra:1 Mem:193.13M (Peak 279.42M) | Time:00:02.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Geometry BVH Mesh.000 32/33 | Packing BVH nodes
+Fra:1 Mem:192.94M (Peak 279.42M) | Time:00:02.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:192.94M (Peak 279.42M) | Time:00:02.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:192.95M (Peak 279.42M) | Time:00:02.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Packing BVH triangles and strands
+Fra:1 Mem:192.95M (Peak 279.42M) | Time:00:02.23 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Packing BVH nodes
+Fra:1 Mem:279.64M (Peak 279.64M) | Time:00:02.26 | Mem:76.84M, Peak:76.84M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:281.31M (Peak 281.31M) | Time:00:02.29 | Mem:120.19M, Peak:120.19M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:297.05M (Peak 297.05M) | Time:00:02.29 | Mem:120.19M, Peak:120.19M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:295.38M (Peak 297.05M) | Time:00:02.30 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:295.38M (Peak 297.05M) | Time:00:02.30 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:295.38M (Peak 297.05M) | Time:00:02.30 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:295.38M (Peak 297.05M) | Time:00:02.30 | Mem:135.93M, Peak:135.93M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:295.38M (Peak 297.05M) | Time:00:02.31 | Mem:136.18M, Peak:136.18M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:295.38M (Peak 297.05M) | Time:00:02.31 | Mem:136.18M, Peak:136.18M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:295.77M (Peak 297.05M) | Time:00:02.31 | Mem:136.57M, Peak:136.57M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:297.18M (Peak 297.18M) | Time:00:02.31 | Mem:137.98M, Peak:137.98M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:297.18M (Peak 297.43M) | Time:00:02.31 | Mem:137.73M, Peak:137.98M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:297.18M (Peak 297.43M) | Time:00:02.31 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:297.18M (Peak 297.43M) | Time:00:02.31 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:297.18M (Peak 297.43M) | Time:00:02.31 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Device | Writing constant memory | Compiling render kernels
+Fra:1 Mem:297.18M (Peak 297.43M) | Time:00:02.31 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:297.18M (Peak 297.43M) | Time:00:02.31 | Mem:137.99M, Peak:137.99M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 0/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:03.33 | Remaining:05:38.25 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 29/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:04.34 | Remaining:05:35.87 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 58/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:05.35 | Remaining:05:34.47 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 87/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:06.35 | Remaining:05:33.37 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 116/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:07.36 | Remaining:05:32.41 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 145/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:08.37 | Remaining:05:31.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 174/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:09.38 | Remaining:05:30.02 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 203/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:10.39 | Remaining:05:29.01 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 232/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:11.40 | Remaining:05:28.19 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 261/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:12.41 | Remaining:05:27.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 290/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:13.42 | Remaining:05:26.21 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 319/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:14.43 | Remaining:05:25.23 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 348/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:15.44 | Remaining:05:24.29 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 377/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:16.45 | Remaining:05:23.28 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 406/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:17.46 | Remaining:05:22.32 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 435/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:18.47 | Remaining:05:21.29 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 464/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:19.48 | Remaining:05:20.29 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 493/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:20.49 | Remaining:05:19.25 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 522/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:21.50 | Remaining:05:18.17 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 551/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:22.51 | Remaining:05:17.15 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 580/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:23.51 | Remaining:05:16.08 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 609/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:24.53 | Remaining:05:15.17 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 638/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:25.54 | Remaining:05:14.19 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 667/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:26.56 | Remaining:05:13.24 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 696/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:27.57 | Remaining:05:12.24 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 725/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:28.58 | Remaining:05:11.26 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 754/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:29.59 | Remaining:05:10.25 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 783/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:30.60 | Remaining:05:09.28 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 812/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:31.62 | Remaining:05:08.35 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 841/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:32.63 | Remaining:05:07.37 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 870/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:33.65 | Remaining:05:06.39 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 899/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:34.66 | Remaining:05:05.43 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 928/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:35.68 | Remaining:05:04.49 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 957/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:36.69 | Remaining:05:03.43 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 986/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:37.70 | Remaining:05:02.43 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1015/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:38.71 | Remaining:05:01.40 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1044/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:39.72 | Remaining:05:00.38 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1073/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:40.73 | Remaining:04:59.37 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1102/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:41.74 | Remaining:04:58.35 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1131/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:42.75 | Remaining:04:57.36 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1160/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:43.77 | Remaining:04:56.36 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1189/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:44.78 | Remaining:04:55.37 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 0/12 Tiles, Sample 1218/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:00:45.03 | Remaining:04:55.14 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1225/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:45.80 | Remaining:04:55.75 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 17/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:46.80 | Remaining:04:56.55 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 39/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:47.81 | Remaining:04:57.28 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 61/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:48.82 | Remaining:04:57.98 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 83/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:49.86 | Remaining:04:58.56 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 106/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:50.90 | Remaining:04:59.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 129/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:51.91 | Remaining:04:59.64 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 151/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:52.91 | Remaining:05:00.10 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 173/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:53.92 | Remaining:05:00.51 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 195/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:54.92 | Remaining:05:00.89 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 217/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:55.97 | Remaining:05:01.21 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 240/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:56.97 | Remaining:05:01.51 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 262/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:57.99 | Remaining:05:01.81 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 284/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:00:58.99 | Remaining:05:02.02 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 306/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:00.03 | Remaining:05:02.17 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 329/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:01.05 | Remaining:05:02.40 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 351/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:02.06 | Remaining:05:02.52 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 373/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:03.07 | Remaining:05:02.65 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 395/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:04.08 | Remaining:05:02.71 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 417/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:05.09 | Remaining:05:02.76 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 439/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:06.10 | Remaining:05:02.78 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 461/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:07.14 | Remaining:05:02.72 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 484/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:08.14 | Remaining:05:02.67 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 506/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:09.14 | Remaining:05:02.57 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 528/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:10.15 | Remaining:05:02.48 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 550/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:11.16 | Remaining:05:02.38 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 572/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:12.17 | Remaining:05:02.24 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 594/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:13.21 | Remaining:05:02.05 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 617/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:14.22 | Remaining:05:01.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 639/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:15.23 | Remaining:05:01.70 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 661/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:16.24 | Remaining:05:01.50 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 683/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:17.24 | Remaining:05:01.26 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 705/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:18.25 | Remaining:05:00.99 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 727/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:19.25 | Remaining:05:00.73 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 749/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:20.26 | Remaining:05:00.46 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 771/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:21.27 | Remaining:05:00.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 793/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:22.29 | Remaining:04:59.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 815/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:23.33 | Remaining:04:59.53 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 838/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:24.34 | Remaining:04:59.19 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 860/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:25.35 | Remaining:04:58.83 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 882/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:26.35 | Remaining:04:58.45 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 904/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:27.36 | Remaining:04:58.06 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 926/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:28.37 | Remaining:04:57.69 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 948/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:29.38 | Remaining:04:57.29 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 970/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:30.39 | Remaining:04:56.88 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 992/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:31.40 | Remaining:04:56.44 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1014/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:32.41 | Remaining:04:56.02 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1036/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:33.41 | Remaining:04:55.55 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1058/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:34.42 | Remaining:04:55.07 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1080/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:35.42 | Remaining:04:54.60 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1102/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:36.43 | Remaining:04:54.12 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1124/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:37.45 | Remaining:04:53.65 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1146/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:38.46 | Remaining:04:53.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1168/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:39.47 | Remaining:04:52.66 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1190/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:40.48 | Remaining:04:52.15 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 1/12 Tiles, Sample 1212/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:01:41.08 | Remaining:04:51.85 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1225/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:41.49 | Remaining:04:51.62 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 9/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:42.51 | Remaining:04:50.97 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 32/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:43.53 | Remaining:04:50.30 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 55/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:44.55 | Remaining:04:49.64 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 78/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:45.58 | Remaining:04:48.97 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 101/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:46.60 | Remaining:04:48.29 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 124/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:47.62 | Remaining:04:47.61 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 147/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:48.64 | Remaining:04:46.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 170/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:49.66 | Remaining:04:46.21 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 193/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:50.69 | Remaining:04:45.53 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 216/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:51.71 | Remaining:04:44.82 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 239/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:52.74 | Remaining:04:44.12 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 262/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:53.76 | Remaining:04:43.40 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 285/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:54.79 | Remaining:04:42.69 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 308/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:55.82 | Remaining:04:41.97 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 331/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:56.84 | Remaining:04:41.23 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 354/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:57.85 | Remaining:04:40.48 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 377/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:58.88 | Remaining:04:39.75 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 400/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:01:59.90 | Remaining:04:39.00 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 423/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:00.93 | Remaining:04:38.26 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 446/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:01.94 | Remaining:04:37.49 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 469/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:02.97 | Remaining:04:36.74 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 492/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:03.99 | Remaining:04:35.96 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 515/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:05.01 | Remaining:04:35.19 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 538/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:06.04 | Remaining:04:34.45 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 561/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:07.07 | Remaining:04:33.67 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 584/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:08.09 | Remaining:04:32.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 607/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:09.12 | Remaining:04:32.12 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 630/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:10.15 | Remaining:04:31.35 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 653/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:11.18 | Remaining:04:30.58 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 676/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:12.21 | Remaining:04:29.82 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 699/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:13.23 | Remaining:04:29.01 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 722/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:14.25 | Remaining:04:28.20 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 745/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:15.27 | Remaining:04:27.39 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 768/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:16.29 | Remaining:04:26.59 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 791/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:17.32 | Remaining:04:25.78 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 814/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:18.34 | Remaining:04:24.97 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 837/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:19.36 | Remaining:04:24.15 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 860/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:20.40 | Remaining:04:23.35 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 883/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:21.43 | Remaining:04:22.56 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 906/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:22.46 | Remaining:04:21.74 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 929/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:23.49 | Remaining:04:20.92 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 952/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:24.50 | Remaining:04:20.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 975/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:25.53 | Remaining:04:19.27 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 998/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:26.56 | Remaining:04:18.44 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1021/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:27.58 | Remaining:04:17.59 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1044/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:28.61 | Remaining:04:16.76 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1067/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:29.63 | Remaining:04:15.92 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1090/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:30.66 | Remaining:04:15.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1113/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:31.68 | Remaining:04:14.24 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1136/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:32.71 | Remaining:04:13.40 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1159/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:33.74 | Remaining:04:12.56 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1182/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:02:34.76 | Remaining:04:11.70 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 2/12 Tiles, Sample 1205/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:02:35.65 | Remaining:04:10.97 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 1225/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:35.77 | Remaining:04:10.74 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 5/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:36.77 | Remaining:04:08.76 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 49/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:37.77 | Remaining:04:06.80 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 93/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:38.79 | Remaining:04:04.87 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 137/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:39.79 | Remaining:04:02.94 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 181/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:40.79 | Remaining:04:01.03 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 225/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:41.80 | Remaining:03:59.14 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 269/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:42.82 | Remaining:03:57.21 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 314/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:43.83 | Remaining:03:55.36 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 358/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:44.84 | Remaining:03:53.51 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 402/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:45.85 | Remaining:03:51.68 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 446/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:46.85 | Remaining:03:49.86 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 490/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:47.86 | Remaining:03:48.05 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 534/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:48.86 | Remaining:03:46.25 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 578/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:49.87 | Remaining:03:44.47 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 622/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:50.87 | Remaining:03:42.69 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 666/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:51.88 | Remaining:03:40.94 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 710/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:52.89 | Remaining:03:39.20 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 754/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:53.90 | Remaining:03:37.48 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 798/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:54.91 | Remaining:03:35.76 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 842/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:55.93 | Remaining:03:34.05 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 886/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:56.93 | Remaining:03:32.35 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 930/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:57.95 | Remaining:03:30.67 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 974/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:58.96 | Remaining:03:28.99 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 1018/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:02:59.96 | Remaining:03:27.31 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 1062/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:03:00.96 | Remaining:03:25.64 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 1106/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:03:01.98 | Remaining:03:23.94 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 1151/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:03:02.98 | Remaining:03:22.30 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 3/12 Tiles, Sample 1195/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:03:03.67 | Remaining:03:21.19 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1225/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:03.99 | Remaining:03:20.88 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 8/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:05.00 | Remaining:03:19.92 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 33/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:06.01 | Remaining:03:18.95 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 58/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:07.02 | Remaining:03:17.99 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 83/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:08.02 | Remaining:03:17.02 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 108/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:09.03 | Remaining:03:16.05 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 133/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:10.04 | Remaining:03:15.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 158/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:11.06 | Remaining:03:14.13 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 183/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:12.06 | Remaining:03:13.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 208/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:13.08 | Remaining:03:12.20 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 233/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:14.09 | Remaining:03:11.23 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 258/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:15.10 | Remaining:03:10.27 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 283/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:16.11 | Remaining:03:09.30 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 308/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:17.12 | Remaining:03:08.34 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 333/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:18.13 | Remaining:03:07.37 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 358/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:19.15 | Remaining:03:06.40 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 383/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:20.16 | Remaining:03:05.44 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 408/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:21.17 | Remaining:03:04.47 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 433/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:22.18 | Remaining:03:03.50 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 458/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:23.19 | Remaining:03:02.53 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 483/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:24.20 | Remaining:03:01.56 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 508/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:25.21 | Remaining:03:00.58 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 533/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:26.21 | Remaining:02:59.61 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 558/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:27.23 | Remaining:02:58.64 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 583/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:28.24 | Remaining:02:57.67 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 608/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:29.25 | Remaining:02:56.70 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 633/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:30.26 | Remaining:02:55.73 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 658/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:31.27 | Remaining:02:54.76 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 683/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:32.28 | Remaining:02:53.78 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 708/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:33.29 | Remaining:02:52.81 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 733/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:34.30 | Remaining:02:51.84 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 758/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:35.31 | Remaining:02:50.86 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 783/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:36.32 | Remaining:02:49.88 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 808/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:37.33 | Remaining:02:48.91 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 833/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:38.34 | Remaining:02:47.94 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 858/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:39.36 | Remaining:02:46.96 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 883/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:40.37 | Remaining:02:45.99 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 908/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:41.38 | Remaining:02:45.01 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 933/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:42.40 | Remaining:02:44.04 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 958/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:43.41 | Remaining:02:43.06 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 983/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:44.42 | Remaining:02:42.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1008/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:45.43 | Remaining:02:41.11 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1033/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:46.44 | Remaining:02:40.13 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1058/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:47.45 | Remaining:02:39.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1083/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:48.46 | Remaining:02:38.18 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1108/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:49.47 | Remaining:02:37.20 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1133/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:50.49 | Remaining:02:36.22 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1158/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:51.50 | Remaining:02:35.25 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1183/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:52.51 | Remaining:02:34.27 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 4/12 Tiles, Sample 1208/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:03:53.20 | Remaining:02:33.60 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1225/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:53.53 | Remaining:02:33.29 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 8/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:54.55 | Remaining:02:32.32 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 33/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:55.57 | Remaining:02:31.34 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 58/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:56.58 | Remaining:02:30.37 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 83/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:57.60 | Remaining:02:29.39 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 108/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:58.62 | Remaining:02:28.41 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 133/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:03:59.64 | Remaining:02:27.44 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 158/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:00.66 | Remaining:02:26.47 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 183/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:01.68 | Remaining:02:25.49 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 208/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:02.70 | Remaining:02:24.51 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 233/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:03.72 | Remaining:02:23.53 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 258/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:04.74 | Remaining:02:22.55 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 283/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:05.76 | Remaining:02:21.58 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 308/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:06.79 | Remaining:02:20.60 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 333/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:07.80 | Remaining:02:19.62 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 358/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:08.82 | Remaining:02:18.64 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 383/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:09.84 | Remaining:02:17.66 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 408/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:10.86 | Remaining:02:16.69 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 433/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:11.88 | Remaining:02:15.71 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 458/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:12.90 | Remaining:02:14.72 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 483/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:13.92 | Remaining:02:13.74 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 508/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:14.94 | Remaining:02:12.76 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 533/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:15.96 | Remaining:02:11.78 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 558/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:16.98 | Remaining:02:10.80 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 583/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:18.00 | Remaining:02:09.82 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 608/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:19.03 | Remaining:02:08.84 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 633/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:20.05 | Remaining:02:07.86 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 658/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:21.08 | Remaining:02:06.88 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 683/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:22.10 | Remaining:02:05.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 708/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:23.11 | Remaining:02:04.91 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 733/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:24.14 | Remaining:02:03.93 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 758/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:25.16 | Remaining:02:02.95 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 783/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:26.18 | Remaining:02:01.97 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 808/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:27.21 | Remaining:02:00.99 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 833/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:28.23 | Remaining:02:00.00 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 858/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:29.25 | Remaining:01:59.02 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 883/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:30.27 | Remaining:01:58.03 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 908/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:31.30 | Remaining:01:57.05 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 933/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:32.32 | Remaining:01:56.07 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 958/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:33.33 | Remaining:01:55.08 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 983/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:34.35 | Remaining:01:54.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1008/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:35.37 | Remaining:01:53.10 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1033/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:36.39 | Remaining:01:52.12 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1058/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:37.42 | Remaining:01:51.13 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1083/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:38.44 | Remaining:01:50.15 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1108/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:39.46 | Remaining:01:49.16 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1133/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:40.48 | Remaining:01:48.17 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1158/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:41.50 | Remaining:01:47.18 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1183/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:42.52 | Remaining:01:46.19 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 5/12 Tiles, Sample 1208/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:04:43.22 | Remaining:01:45.52 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1225/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:43.52 | Remaining:01:45.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 10/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:44.52 | Remaining:01:43.66 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 43/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:45.52 | Remaining:01:42.23 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 76/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:46.55 | Remaining:01:40.76 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 110/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:47.55 | Remaining:01:39.35 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 143/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:48.56 | Remaining:01:37.93 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 176/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:49.59 | Remaining:01:36.48 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 210/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:50.59 | Remaining:01:35.07 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 243/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:51.59 | Remaining:01:33.67 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 276/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:52.60 | Remaining:01:32.27 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 309/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:53.60 | Remaining:01:30.87 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 342/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:54.60 | Remaining:01:29.48 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 375/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:55.60 | Remaining:01:28.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 408/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:56.61 | Remaining:01:26.70 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 441/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:57.64 | Remaining:01:25.28 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 475/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:58.64 | Remaining:01:23.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 508/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:04:59.65 | Remaining:01:22.52 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 541/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:00.65 | Remaining:01:21.15 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 574/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:01.65 | Remaining:01:19.78 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 607/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:02.66 | Remaining:01:18.41 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 640/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:03.69 | Remaining:01:17.01 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 674/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:04.69 | Remaining:01:15.65 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 707/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:05.72 | Remaining:01:14.25 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 741/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:06.73 | Remaining:01:12.90 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 774/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:07.73 | Remaining:01:11.54 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 807/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:08.73 | Remaining:01:10.20 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 840/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:09.76 | Remaining:01:08.81 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 874/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:10.76 | Remaining:01:07.47 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 907/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:11.77 | Remaining:01:06.13 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 940/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:12.78 | Remaining:01:04.79 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 973/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:13.78 | Remaining:01:03.46 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1006/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:14.81 | Remaining:01:02.09 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1040/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:15.82 | Remaining:01:00.76 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1073/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:16.82 | Remaining:00:59.43 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1106/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:17.83 | Remaining:00:58.11 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1139/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:18.83 | Remaining:00:56.79 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1172/1225
+Fra:1 Mem:299.18M (Peak 301.68M) | Time:05:19.84 | Remaining:00:55.47 | Mem:140.00M, Peak:140.00M | Scene, RenderLayer | Rendered 6/12 Tiles, Sample 1205/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:20.45 | Remaining:00:54.67 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 1225/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:20.85 | Remaining:00:53.70 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 31/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:21.86 | Remaining:00:51.25 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 109/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:22.87 | Remaining:00:48.82 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 187/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:23.88 | Remaining:00:46.39 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 266/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:24.88 | Remaining:00:44.00 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 344/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:25.88 | Remaining:00:41.63 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 422/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:26.90 | Remaining:00:39.25 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 501/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:27.91 | Remaining:00:36.92 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 579/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:28.91 | Remaining:00:34.60 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 657/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:29.92 | Remaining:00:32.31 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 735/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:30.92 | Remaining:00:30.06 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 812/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:31.93 | Remaining:00:27.76 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 891/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:32.94 | Remaining:00:25.52 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 969/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:33.94 | Remaining:00:23.32 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 1046/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:34.95 | Remaining:00:21.10 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 1124/1225
+Fra:1 Mem:298.68M (Peak 301.68M) | Time:05:35.96 | Remaining:00:18.90 | Mem:139.50M, Peak:140.00M | Scene, RenderLayer | Rendered 7/12 Tiles, Sample 1202/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:36.26 | Remaining:00:18.26 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 8/12 Tiles, Sample 1225/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:36.96 | Remaining:00:17.65 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 8/12 Tiles, Sample 154/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:37.96 | Remaining:00:16.78 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 8/12 Tiles, Sample 374/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:38.96 | Remaining:00:15.91 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 8/12 Tiles, Sample 594/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:39.97 | Remaining:00:15.05 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 8/12 Tiles, Sample 812/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:40.97 | Remaining:00:14.18 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 8/12 Tiles, Sample 1032/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:41.85 | Remaining:00:13.42 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 9/12 Tiles, Sample 1225/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:41.97 | Remaining:00:13.00 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 9/12 Tiles, Sample 102/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:42.97 | Remaining:00:09.53 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 9/12 Tiles, Sample 956/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:43.29 | Remaining:00:08.45 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 10/12 Tiles, Sample 1225/1225
+Fra:1 Mem:297.40M (Peak 301.68M) | Time:05:43.97 | Remaining:00:06.13 | Mem:138.22M, Peak:140.00M | Scene, RenderLayer | Rendered 10/12 Tiles, Sample 580/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:44.74 | Remaining:00:03.58 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 11/12 Tiles, Sample 1225/1225
+Fra:1 Mem:297.35M (Peak 301.68M) | Time:05:44.97 | Remaining:00:02.92 | Mem:138.16M, Peak:140.00M | Scene, RenderLayer | Rendered 11/12 Tiles, Sample 224/1225
+Fra:1 Mem:297.35M (Peak 301.68M) | Time:05:45.98 | Remaining:00:00.14 | Mem:138.16M, Peak:140.00M | Scene, RenderLayer | Rendered 11/12 Tiles, Sample 1176/1225
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:46.03 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Rendered 12/12 Tiles
+Fra:1 Mem:297.18M (Peak 301.68M) | Time:05:46.03 | Mem:138.00M, Peak:140.00M | Scene, RenderLayer | Finished
+Fra:1 Mem:41.31M (Peak 301.68M) | Time:05:46.08 | Compositing
+Fra:1 Mem:45.22M (Peak 301.68M) | Time:05:46.11 | Compositing | Determining resolution
+Fra:1 Mem:45.22M (Peak 301.68M) | Time:05:46.11 | Compositing | Initializing execution
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.43 | Compositing | Tile 1-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.43 | Compositing | Tile 2-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.43 | Compositing | Tile 3-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.43 | Compositing | Tile 4-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.46 | Compositing | Tile 5-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.46 | Compositing | Tile 6-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.48 | Compositing | Tile 7-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.48 | Compositing | Tile 8-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.48 | Compositing | Tile 9-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.48 | Compositing | Tile 10-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.48 | Compositing | Tile 11-12
+Fra:1 Mem:88.80M (Peak 301.68M) | Time:05:46.49 | Compositing | Tile 12-12
+Fra:1 Mem:88.74M (Peak 301.68M) | Time:05:46.50 | Compositing | De-initializing execution
+Saved: '<logs>/bmw27_stock_745mhz_1x_K2_CUDA_0001.png'
+ Time: 05:47.69 (Saving: 00:01.18)
+
+CYCLES_DEV: CUDA GRID K2 (Display)
+CYCLES_DEV: CUDA GRID K2 (Display)
+CYCLES_DEV: CPU Intel Xeon CPU E5-2698 v3 @ 2.30GHz
+ENABLED_K2_COUNT: 1
+
+Blender quit
+

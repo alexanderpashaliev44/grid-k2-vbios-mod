@@ -1,0 +1,329 @@
+
+[LuxCore][0.000] Configuration: 
+[LuxCore][0.000]   renderengine.type = "PATHOCL"
+[LuxCore][0.000]   opencl.platform.index = "-1"
+[LuxCore][0.000]   opencl.cpu.use = "0"
+[LuxCore][0.000]   opencl.gpu.use = "1"
+[LuxCore][0.000]   opencl.gpu.workgroup.size = "64"
+[LuxCore][0.000]   scene.epsilon.min = "9.99999971718068536574719e-10"
+[LuxCore][0.000]   scene.epsilon.max = "0.100000001490116119384766"
+[LuxCore][0.000]   accelerator.instances.enable = "0"
+[LuxCore][0.000]   path.maxdepth = "12"
+[LuxCore][0.000]   film.width = "800"
+[LuxCore][0.000]   film.height = "800"
+[LuxCore][0.000]   sampler.type = "RANDOM"
+[LuxCore][0.000]   film.filter.type = "GAUSSIAN"
+[LuxCore][0.000]   film.filter.xwidth = "1"
+[LuxCore][0.000]   film.filter.ywidth = "1"
+[LuxCore][0.000]   scene.file = "scenes/luxball/scene.scn"
+[LuxCore][0.000]   film.imagepipeline.0.type = "TONEMAP_LINEAR"
+[LuxCore][0.000]   film.imagepipeline.1.type = "GAMMA_CORRECTION"
+[LuxCore][0.000]   film.imagepipeline.1.value = "2.2"
+[LuxCore][0.000]   opencl.devices.select = "0101"
+[LuxCore][0.000]   batch.halttime = "120"
+[SDL][0.000] Reading scene: scenes/luxball/scene.scn
+[SDL][0.000] Camera type: perspective
+[SDL][0.000] Camera position: Point[0.649247, 0.279196, 0.148695]
+[SDL][0.000] Camera target: Point[0.10751, 1.04879, -0.189305]
+[SDL][0.000] Camera clipping plane disabled
+[SDL][0.000] Texture definition: texture-0x7f4e0b479080
+[SDL][0.000] Reading texture map: scenes/luxball/imagemap-00001.exr
+[SDL][0.031] Texture definition: texture-0x7f4e0b47ab80
+[SDL][0.031] Material definition: material-0x7f4e0b4790b0
+[SDL][0.031] Material definition: material-0x7f4e0b479170
+[SDL][0.031] Material definition: material-0x7f4e0b4a7a50
+[SDL][0.031] Material definition: material-0x7f4e0b47a5e0
+[SDL][0.094] Scene objects count: 7
+[SDL][0.094] Light definition: infinitelight
+[SDL][0.094] Reading texture map: scenes/luxball/imagemap-00000.exr
+[LuxCore][0.234] Film resolution: 800x800
+[LuxRays][0.422] OpenCL Platform 0: Intel(R) Corporation
+[LuxRays][0.422] OpenCL Platform 1: NVIDIA Corporation
+[LuxRays][0.422] Device 0 name: NativeThread
+[LuxRays][0.422] Device 0 type: NATIVE_THREAD
+[LuxRays][0.422] Device 0 compute units: 1
+[LuxRays][0.422] Device 0 preferred float vector width: 4
+[LuxRays][0.422] Device 0 max allocable memory: 0MBytes
+[LuxRays][0.422] Device 0 max allocable memory block size: 0MBytes
+[LuxRays][0.422] Device 1 name: Intel(R) Xeon(R) CPU E5-2698 v3 @ 2.30GHz
+[LuxRays][0.422] Device 1 type: OPENCL_CPU
+[LuxRays][0.422] Device 1 compute units: 32
+[LuxRays][0.422] Device 1 preferred float vector width: 8
+[LuxRays][0.422] Device 1 max allocable memory: 65435MBytes
+[LuxRays][0.422] Device 1 max allocable memory block size: 32717MBytes
+[LuxRays][0.422] Device 2 name: GRID K2
+[LuxRays][0.422] Device 2 type: OPENCL_GPU
+[LuxRays][0.422] Device 2 compute units: 8
+[LuxRays][0.422] Device 2 preferred float vector width: 1
+[LuxRays][0.422] Device 2 max allocable memory: 4096MBytes
+[LuxRays][0.422] Device 2 max allocable memory block size: 1024MBytes
+[LuxRays][0.422] Device 3 name: Quadro 2000
+[LuxRays][0.422] Device 3 type: OPENCL_GPU
+[LuxRays][0.422] Device 3 compute units: 4
+[LuxRays][0.422] Device 3 preferred float vector width: 1
+[LuxRays][0.422] Device 3 max allocable memory: 1024MBytes
+[LuxRays][0.422] Device 3 max allocable memory block size: 256MBytes
+[LuxRays][0.422] Device 4 name: GRID K2
+[LuxRays][0.422] Device 4 type: OPENCL_GPU
+[LuxRays][0.422] Device 4 compute units: 8
+[LuxRays][0.422] Device 4 preferred float vector width: 1
+[LuxRays][0.422] Device 4 max allocable memory: 4096MBytes
+[LuxRays][0.422] Device 4 max allocable memory block size: 1024MBytes
+[LuxRays][0.422] Preprocessing DataSet
+[LuxRays][0.422] Total vertex count: 124324
+[LuxRays][0.422] Total triangle count: 217544
+[LuxRays][0.422] Preprocessing DataSet done
+[LuxRays][0.437] Creating 2 intersection device(s)
+[LuxRays][0.437] Allocating intersection device 0: GRID K2 (Type = OPENCL_GPU)
+[LuxRays][0.437] Allocating intersection device 1: GRID K2 (Type = OPENCL_GPU)
+[LuxCore][0.437] OpenCL Devices used:
+[LuxCore][0.437] [GRID K2Intersect]
+[LuxCore][0.437]   Device OpenCL version: OpenCL 1.2 CUDA
+[LuxCore][0.437] [GRID K2Intersect]
+[LuxCore][0.437]   Device OpenCL version: OpenCL 1.2 CUDA
+[LuxRays][0.437] Adding DataSet accelerator: BVH
+[LuxRays][0.437] Total vertex count: 124324
+[LuxRays][0.437] Total triangle count: 217544
+[LuxRays][0.453] BVH Dataset preprocessing time: 15ms
+[LuxRays][0.453] Building BVH, primitives: 217544
+[LuxRays][0.609] BVH build hierarchy time: 156ms
+[LuxRays][0.609] Pre-processing BVH, total nodes: 324654
+[LuxRays][0.640] BVH build array time: 30ms
+[LuxRays][0.640] Total BVH memory usage: 10145Kbytes
+[LuxRays][0.640] BVH build time: 202ms
+[LuxCore][0.640] Configuring 2 CPU render threads
+[LuxRays][0.703] [OpenCL device::GRID K2Intersect] Vertices buffer size (Page 0, 124324 vertices): 1456Kbytes
+[LuxRays][0.719] [OpenCL device::GRID K2Intersect] BVH buffer size (Page 0, 324654 nodes): 10145Kbytes
+[LuxRays][0.797] [OpenCL device::GRID K2Intersect] Vertices buffer size (Page 0, 124324 vertices): 1456Kbytes
+[LuxRays][0.797] [OpenCL device::GRID K2Intersect] BVH buffer size (Page 0, 324654 nodes): 10145Kbytes
+[LuxCore][0.812] [PathOCLRenderEngine] OpenCL task count: 1048576
+[LuxCore][0.812] [PathOCLBaseRenderEngine] OpenCL max. page memory size: 1048576Kbytes
+[LuxCore][0.812] Compile Geometry
+[LuxCore][0.812] Scene geometry compilation time: 0ms
+[LuxCore][0.812] Compile 4 Textures
+[LuxCore][0.812] Textures compilation time: 0ms
+[LuxCore][0.812] Compile 4 Materials
+[LuxCore][0.812] Material compilation time: 0ms
+[LuxCore][0.812] Compile Lights
+[LuxCore][0.875] Lights compilation time: 62ms
+[LuxCore][0.875] Compile ImageMaps
+[LuxCore][0.890] Image maps page(s) count: 1
+[LuxCore][0.890]  RGB channel page 0 size: 35788Kbytes
+[LuxCore][0.890] Texture maps compilation time: 15ms
+[LuxCore][0.890] Starting 2 PathOCL render threads
+[LuxCore][0.890] [PathOCLBaseRenderThread::0] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] Camera buffer size: 5444bytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] Normals buffer size: 1456Kbytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] UVs buffer size: 832Kbytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] Vertices buffer size: 1456Kbytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] Triangles buffer size: 2549Kbytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] Mesh description buffer size: 1064bytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] ImageMap descriptions buffer size: 48bytes
+[LuxCore][0.906] [PathOCLBaseRenderThread::0] ImageMaps buffer size: 35788Kbytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] Textures buffer size: 1088bytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] Materials buffer size: 480bytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] Mesh material index buffer size: 28bytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] Lights buffer size: 292bytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] Env. light indices buffer size: 4bytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] Light offsets buffer size: 28bytes
+[LuxCore][0.922] [PathOCLBaseRenderThread::0] InfiniteLight distributions buffer size: 65600Kbytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] LightsDistribution buffer size: 16bytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] Ray buffer size: 49152Kbytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] RayHit buffer size: 20480Kbytes
+[LuxCore][0.937] [PathOCLRenderThread::0] Size of a GPUTask: 12bytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] GPUTask buffer size: 12288Kbytes
+[LuxCore][0.937] [PathOCLRenderThread::0] Size of a GPUTask DirectLight: 64bytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] GPUTaskDirectLight buffer size: 65536Kbytes
+[LuxCore][0.937] [PathOCLRenderThread::0] Size of a GPUTask State: 116bytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] GPUTaskState buffer size: 118784Kbytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] GPUTask Stats buffer size: 4096Kbytes
+[LuxCore][0.937] [PathOCLRenderThread::0] Size of a Sample: 32bytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] Sample buffer size: 32768Kbytes
+[LuxCore][0.937] [PathOCLRenderThread::0] Sample dimensions: 89
+[LuxCore][0.937] [PathOCLRenderThread::0] Size of a SampleData: 8bytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] SampleData buffer size: 8192Kbytes
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] Defined symbols:  -D LUXRAYS_OPENCL_KERNEL -D SLG_OPENCL_KERNEL -D RENDER_ENGINE_PATHOCL -D PARAM_RAY_EPSILON_MIN=1.000000e-009f -D PARAM_RAY_EPSILON_MAX=1.000000e-001f -D PARAM_LIGHT_WORLD_RADIUS_SCALE=1.000000e+001f -D PARAM_ACCEL_BVH -D PARAM_FILM_RADIANCE_GROUP_0 -D PARAM_FILM_RADIANCE_GROUP_COUNT=1 -D PARAM_HAS_NORMALS_BUFFER -D PARAM_HAS_UVS_BUFFER -D PARAM_ENABLE_TEX_CONST_FLOAT3 -D PARAM_ENABLE_TEX_IMAGEMAP -D PARAM_ENABLE_MAT_MATTE -D PARAM_ENABLE_MAT_MIRROR -D PARAM_CAMERA_TYPE=0 -D PARAM_CAMERA_HAS_DOF -D PARAM_HAS_INFINITELIGHT -D PARAM_TRIANGLE_LIGHT_COUNT=0 -D PARAM_LIGHT_COUNT=1 -D PARAM_HAS_INFINITELIGHTS -D PARAM_HAS_ENVLIGHTS -D PARAM_HAS_IMAGEMAPS -D PARAM_IMAGEMAPS_PAGE_0 -D PARAM_IMAGEMAPS_COUNT=1 -D PARAM_DEVICE_INDEX=0 -D PARAM_DEVICE_COUNT=2  -D PARAM_TASK_COUNT=1048576 -D PARAM_MAX_PATH_DEPTH=12 -D PARAM_RR_DEPTH=3 -D PARAM_RR_CAP=5.000000e-001f -D PARAM_RADIANCE_CLAMP_MAXVALUE=0.000000e+000f -D PARAM_PDF_CLAMP_VALUE=0.000000e+000f -D PARAM_IMAGE_FILTER_TYPE=2 -D PARAM_IMAGE_FILTER_WIDTH_X=1.000000e+000f -D PARAM_IMAGE_FILTER_WIDTH_Y=1.000000e+000f -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_X=1 -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_Y=1 -D PARAM_IMAGE_FILTER_GAUSSIAN_ALPHA=2.000000e+000f -D PARAM_SAMPLER_TYPE=0
+[LuxCore][0.937] [PathOCLBaseRenderThread::0] Compiling kernels 
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Kernels cached
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling Film_Clear Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling Init Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_RT_NEXT_VERTEX Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_HIT_NOTHING Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_HIT_OBJECT Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_RT_DL Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_DL_ILLUMINATE Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_DL_SAMPLE_BSDF Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_GENERATE_NEXT_VERTEX_RAY Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_SPLAT_SAMPLE Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_NEXT_SAMPLE Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Compiling AdvancePaths_MK_GENERATE_CAMERA_RAY Kernel
+[LuxCore][0.953] [PathOCLBaseRenderThread::0] Kernels compilation time: 15ms
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] RADIANCE_PER_PIXEL_NORMALIZEDs[0] buffer size: 10000Kbytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] Camera buffer size: 5444bytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] Normals buffer size: 1456Kbytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] UVs buffer size: 832Kbytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] Vertices buffer size: 1456Kbytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] Triangles buffer size: 2549Kbytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] Mesh description buffer size: 1064bytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] ImageMap descriptions buffer size: 48bytes
+[LuxCore][0.953] [PathOCLBaseRenderThread::1] ImageMaps buffer size: 35788Kbytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] Textures buffer size: 1088bytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] Materials buffer size: 480bytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] Mesh material index buffer size: 28bytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] Lights buffer size: 292bytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] Env. light indices buffer size: 4bytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] Light offsets buffer size: 28bytes
+[LuxCore][0.969] [PathOCLBaseRenderThread::1] InfiniteLight distributions buffer size: 65600Kbytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] LightsDistribution buffer size: 16bytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Ray buffer size: 49152Kbytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] RayHit buffer size: 20480Kbytes
+[LuxCore][1.000] [PathOCLRenderThread::1] Size of a GPUTask: 12bytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] GPUTask buffer size: 12288Kbytes
+[LuxCore][1.000] [PathOCLRenderThread::1] Size of a GPUTask DirectLight: 64bytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] GPUTaskDirectLight buffer size: 65536Kbytes
+[LuxCore][1.000] [PathOCLRenderThread::1] Size of a GPUTask State: 116bytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] GPUTaskState buffer size: 118784Kbytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] GPUTask Stats buffer size: 4096Kbytes
+[LuxCore][1.000] [PathOCLRenderThread::1] Size of a Sample: 32bytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Sample buffer size: 32768Kbytes
+[LuxCore][1.000] [PathOCLRenderThread::1] Sample dimensions: 89
+[LuxCore][1.000] [PathOCLRenderThread::1] Size of a SampleData: 8bytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] SampleData buffer size: 8192Kbytes
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Defined symbols:  -D LUXRAYS_OPENCL_KERNEL -D SLG_OPENCL_KERNEL -D RENDER_ENGINE_PATHOCL -D PARAM_RAY_EPSILON_MIN=1.000000e-009f -D PARAM_RAY_EPSILON_MAX=1.000000e-001f -D PARAM_LIGHT_WORLD_RADIUS_SCALE=1.000000e+001f -D PARAM_ACCEL_BVH -D PARAM_FILM_RADIANCE_GROUP_0 -D PARAM_FILM_RADIANCE_GROUP_COUNT=1 -D PARAM_HAS_NORMALS_BUFFER -D PARAM_HAS_UVS_BUFFER -D PARAM_ENABLE_TEX_CONST_FLOAT3 -D PARAM_ENABLE_TEX_IMAGEMAP -D PARAM_ENABLE_MAT_MATTE -D PARAM_ENABLE_MAT_MIRROR -D PARAM_CAMERA_TYPE=0 -D PARAM_CAMERA_HAS_DOF -D PARAM_HAS_INFINITELIGHT -D PARAM_TRIANGLE_LIGHT_COUNT=0 -D PARAM_LIGHT_COUNT=1 -D PARAM_HAS_INFINITELIGHTS -D PARAM_HAS_ENVLIGHTS -D PARAM_HAS_IMAGEMAPS -D PARAM_IMAGEMAPS_PAGE_0 -D PARAM_IMAGEMAPS_COUNT=1 -D PARAM_DEVICE_INDEX=1 -D PARAM_DEVICE_COUNT=2  -D PARAM_TASK_COUNT=1048576 -D PARAM_MAX_PATH_DEPTH=12 -D PARAM_RR_DEPTH=3 -D PARAM_RR_CAP=5.000000e-001f -D PARAM_RADIANCE_CLAMP_MAXVALUE=0.000000e+000f -D PARAM_PDF_CLAMP_VALUE=0.000000e+000f -D PARAM_IMAGE_FILTER_TYPE=2 -D PARAM_IMAGE_FILTER_WIDTH_X=1.000000e+000f -D PARAM_IMAGE_FILTER_WIDTH_Y=1.000000e+000f -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_X=1 -D PARAM_IMAGE_FILTER_PIXEL_WIDTH_Y=1 -D PARAM_IMAGE_FILTER_GAUSSIAN_ALPHA=2.000000e+000f -D PARAM_SAMPLER_TYPE=0
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling kernels 
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Kernels cached
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling Film_Clear Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling Init Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_RT_NEXT_VERTEX Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_HIT_NOTHING Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_HIT_OBJECT Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_RT_DL Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_DL_ILLUMINATE Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_DL_SAMPLE_BSDF Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_GENERATE_NEXT_VERTEX_RAY Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_SPLAT_SAMPLE Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_NEXT_SAMPLE Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Compiling AdvancePaths_MK_GENERATE_CAMERA_RAY Kernel
+[LuxCore][1.000] [PathOCLBaseRenderThread::1] Kernels compilation time: 0ms
+[Elapsed time:   1/120sec][Samples    0/0][Convergence 0.000000%][Avg. samples/sec  0.00M on 217.5K tris]
+[Elapsed time:   2/120sec][Samples    0/0][Convergence 0.000000%][Avg. samples/sec  0.00M on 217.5K tris]
+[Elapsed time:   3/120sec][Samples   38/0][Convergence 0.000000%][Avg. samples/sec  8.17M on 217.5K tris]
+[Elapsed time:   4/120sec][Samples   38/0][Convergence 0.000000%][Avg. samples/sec  6.11M on 217.5K tris]
+[Elapsed time:   5/120sec][Samples   38/0][Convergence 0.000000%][Avg. samples/sec  4.89M on 217.5K tris]
+[Elapsed time:   6/120sec][Samples   78/0][Convergence 0.000000%][Avg. samples/sec  8.19M on 217.5K tris]
+[Elapsed time:   7/120sec][Samples   78/0][Convergence 0.000000%][Avg. samples/sec  7.02M on 217.5K tris]
+[Elapsed time:   8/120sec][Samples  117/0][Convergence 0.000000%][Avg. samples/sec  9.23M on 217.5K tris]
+[Elapsed time:   9/120sec][Samples  117/0][Convergence 0.000000%][Avg. samples/sec  8.21M on 217.5K tris]
+[Elapsed time:  10/120sec][Samples  117/0][Convergence 0.000000%][Avg. samples/sec  7.39M on 217.5K tris]
+[Elapsed time:  11/120sec][Samples  156/0][Convergence 0.000000%][Avg. samples/sec  8.97M on 217.5K tris]
+[Elapsed time:  12/120sec][Samples  156/0][Convergence 0.000000%][Avg. samples/sec  8.22M on 217.5K tris]
+[Elapsed time:  13/120sec][Samples  195/0][Convergence 0.000000%][Avg. samples/sec  9.48M on 217.5K tris]
+[Elapsed time:  14/120sec][Samples  195/0][Convergence 0.000000%][Avg. samples/sec  8.81M on 217.5K tris]
+[Elapsed time:  15/120sec][Samples  195/0][Convergence 0.000000%][Avg. samples/sec  8.23M on 217.5K tris]
+[Elapsed time:  16/120sec][Samples  235/0][Convergence 0.000000%][Avg. samples/sec  9.26M on 217.5K tris]
+[Elapsed time:  17/120sec][Samples  235/0][Convergence 0.000000%][Avg. samples/sec  8.70M on 217.5K tris]
+[Elapsed time:  18/120sec][Samples  274/0][Convergence 0.000000%][Avg. samples/sec  9.59M on 217.5K tris]
+[Elapsed time:  19/120sec][Samples  274/0][Convergence 0.000000%][Avg. samples/sec  9.09M on 217.5K tris]
+[Elapsed time:  20/120sec][Samples  274/0][Convergence 0.000000%][Avg. samples/sec  8.64M on 217.5K tris]
+[Elapsed time:  21/120sec][Samples  313/0][Convergence 0.000000%][Avg. samples/sec  9.40M on 217.5K tris]
+[Elapsed time:  22/120sec][Samples  313/0][Convergence 0.000000%][Avg. samples/sec  8.98M on 217.5K tris]
+[Elapsed time:  23/120sec][Samples  353/0][Convergence 0.000000%][Avg. samples/sec  9.66M on 217.5K tris]
+[Elapsed time:  24/120sec][Samples  353/0][Convergence 0.000000%][Avg. samples/sec  9.26M on 217.5K tris]
+[Elapsed time:  25/120sec][Samples  353/0][Convergence 0.000000%][Avg. samples/sec  8.89M on 217.5K tris]
+[Elapsed time:  26/120sec][Samples  392/0][Convergence 0.000000%][Avg. samples/sec  9.50M on 217.5K tris]
+[Elapsed time:  27/120sec][Samples  392/0][Convergence 0.000000%][Avg. samples/sec  9.15M on 217.5K tris]
+[Elapsed time:  28/120sec][Samples  431/0][Convergence 0.000000%][Avg. samples/sec  9.71M on 217.5K tris]
+[Elapsed time:  29/120sec][Samples  431/0][Convergence 0.000000%][Avg. samples/sec  9.37M on 217.5K tris]
+[Elapsed time:  30/120sec][Samples  431/0][Convergence 0.000000%][Avg. samples/sec  9.06M on 217.5K tris]
+[Elapsed time:  31/120sec][Samples  470/0][Convergence 0.000000%][Avg. samples/sec  9.57M on 217.5K tris]
+[Elapsed time:  32/120sec][Samples  470/0][Convergence 0.000000%][Avg. samples/sec  9.27M on 217.5K tris]
+[Elapsed time:  33/120sec][Samples  510/0][Convergence 0.000000%][Avg. samples/sec  9.74M on 217.5K tris]
+[Elapsed time:  34/120sec][Samples  510/0][Convergence 0.000000%][Avg. samples/sec  9.46M on 217.5K tris]
+[Elapsed time:  35/120sec][Samples  510/0][Convergence 0.000000%][Avg. samples/sec  9.18M on 217.5K tris]
+[Elapsed time:  36/120sec][Samples  549/0][Convergence 0.000000%][Avg. samples/sec  9.61M on 217.5K tris]
+[Elapsed time:  37/120sec][Samples  549/0][Convergence 0.000000%][Avg. samples/sec  9.35M on 217.5K tris]
+[Elapsed time:  38/120sec][Samples  588/0][Convergence 0.000000%][Avg. samples/sec  9.76M on 217.5K tris]
+[Elapsed time:  39/120sec][Samples  588/0][Convergence 0.000000%][Avg. samples/sec  9.51M on 217.5K tris]
+[Elapsed time:  40/120sec][Samples  588/0][Convergence 0.000000%][Avg. samples/sec  9.27M on 217.5K tris]
+[Elapsed time:  41/120sec][Samples  627/0][Convergence 0.000000%][Avg. samples/sec  9.65M on 217.5K tris]
+[Elapsed time:  42/120sec][Samples  627/0][Convergence 0.000000%][Avg. samples/sec  9.42M on 217.5K tris]
+[Elapsed time:  43/120sec][Samples  667/0][Convergence 0.000000%][Avg. samples/sec  9.77M on 217.5K tris]
+[Elapsed time:  44/120sec][Samples  667/0][Convergence 0.000000%][Avg. samples/sec  9.55M on 217.5K tris]
+[Elapsed time:  45/120sec][Samples  667/0][Convergence 0.000000%][Avg. samples/sec  9.34M on 217.5K tris]
+[Elapsed time:  46/120sec][Samples  706/0][Convergence 0.000000%][Avg. samples/sec  9.68M on 217.5K tris]
+[Elapsed time:  47/120sec][Samples  706/0][Convergence 0.000000%][Avg. samples/sec  9.47M on 217.5K tris]
+[Elapsed time:  48/120sec][Samples  726/0][Convergence 0.000000%][Avg. samples/sec  9.53M on 217.5K tris]
+[Elapsed time:  49/120sec][Samples  745/0][Convergence 0.000000%][Avg. samples/sec  9.58M on 217.5K tris]
+[Elapsed time:  50/120sec][Samples  745/0][Convergence 0.000000%][Avg. samples/sec  9.40M on 217.5K tris]
+[Elapsed time:  51/120sec][Samples  785/0][Convergence 0.000000%][Avg. samples/sec  9.69M on 217.5K tris]
+[Elapsed time:  52/120sec][Samples  785/0][Convergence 0.000000%][Avg. samples/sec  9.51M on 217.5K tris]
+[Elapsed time:  53/120sec][Samples  804/0][Convergence 0.000000%][Avg. samples/sec  9.56M on 217.5K tris]
+[Elapsed time:  54/120sec][Samples  824/0][Convergence 0.000000%][Avg. samples/sec  9.61M on 217.5K tris]
+[Elapsed time:  55/120sec][Samples  824/0][Convergence 0.000000%][Avg. samples/sec  9.44M on 217.5K tris]
+[Elapsed time:  56/120sec][Samples  863/0][Convergence 0.000000%][Avg. samples/sec  9.71M on 217.5K tris]
+[Elapsed time:  57/120sec][Samples  863/0][Convergence 0.000000%][Avg. samples/sec  9.54M on 217.5K tris]
+[Elapsed time:  58/120sec][Samples  883/0][Convergence 0.000000%][Avg. samples/sec  9.59M on 217.5K tris]
+[Elapsed time:  59/120sec][Samples  902/0][Convergence 0.000000%][Avg. samples/sec  9.64M on 217.5K tris]
+[Elapsed time:  60/120sec][Samples  902/0][Convergence 0.000000%][Avg. samples/sec  9.48M on 217.5K tris]
+[Elapsed time:  62/120sec][Samples  942/0][Convergence 0.000000%][Avg. samples/sec  9.73M on 217.5K tris]
+[Elapsed time:  63/120sec][Samples  942/0][Convergence 0.000000%][Avg. samples/sec  9.57M on 217.5K tris]
+[Elapsed time:  64/120sec][Samples  961/0][Convergence 0.000000%][Avg. samples/sec  9.62M on 217.5K tris]
+[Elapsed time:  65/120sec][Samples  981/0][Convergence 0.000000%][Avg. samples/sec  9.66M on 217.5K tris]
+[Elapsed time:  66/120sec][Samples  981/0][Convergence 0.000000%][Avg. samples/sec  9.51M on 217.5K tris]
+[Elapsed time:  67/120sec][Samples 1020/0][Convergence 0.000000%][Avg. samples/sec  9.74M on 217.5K tris]
+[Elapsed time:  68/120sec][Samples 1020/0][Convergence 0.000000%][Avg. samples/sec  9.59M on 217.5K tris]
+[Elapsed time:  69/120sec][Samples 1040/0][Convergence 0.000000%][Avg. samples/sec  9.63M on 217.5K tris]
+[Elapsed time:  70/120sec][Samples 1059/0][Convergence 0.000000%][Avg. samples/sec  9.67M on 217.5K tris]
+[Elapsed time:  71/120sec][Samples 1059/0][Convergence 0.000000%][Avg. samples/sec  9.54M on 217.5K tris]
+[Elapsed time:  72/120sec][Samples 1099/0][Convergence 0.000000%][Avg. samples/sec  9.75M on 217.5K tris]
+[Elapsed time:  73/120sec][Samples 1099/0][Convergence 0.000000%][Avg. samples/sec  9.61M on 217.5K tris]
+[Elapsed time:  74/120sec][Samples 1118/0][Convergence 0.000000%][Avg. samples/sec  9.65M on 217.5K tris]
+[Elapsed time:  75/120sec][Samples 1138/0][Convergence 0.000000%][Avg. samples/sec  9.69M on 217.5K tris]
+[Elapsed time:  76/120sec][Samples 1138/0][Convergence 0.000000%][Avg. samples/sec  9.56M on 217.5K tris]
+[Elapsed time:  77/120sec][Samples 1177/0][Convergence 0.000000%][Avg. samples/sec  9.76M on 217.5K tris]
+[Elapsed time:  78/120sec][Samples 1177/0][Convergence 0.000000%][Avg. samples/sec  9.63M on 217.5K tris]
+[Elapsed time:  79/120sec][Samples 1197/0][Convergence 0.000000%][Avg. samples/sec  9.67M on 217.5K tris]
+[Elapsed time:  80/120sec][Samples 1217/0][Convergence 0.000000%][Avg. samples/sec  9.70M on 217.5K tris]
+[Elapsed time:  81/120sec][Samples 1217/0][Convergence 0.000000%][Avg. samples/sec  9.58M on 217.5K tris]
+[Elapsed time:  82/120sec][Samples 1256/0][Convergence 0.000000%][Avg. samples/sec  9.77M on 217.5K tris]
+[Elapsed time:  83/120sec][Samples 1256/0][Convergence 0.000000%][Avg. samples/sec  9.65M on 217.5K tris]
+[Elapsed time:  84/120sec][Samples 1275/0][Convergence 0.000000%][Avg. samples/sec  9.68M on 217.5K tris]
+[Elapsed time:  85/120sec][Samples 1295/0][Convergence 0.000000%][Avg. samples/sec  9.71M on 217.5K tris]
+[Elapsed time:  86/120sec][Samples 1295/0][Convergence 0.000000%][Avg. samples/sec  9.60M on 217.5K tris]
+[Elapsed time:  87/120sec][Samples 1334/0][Convergence 0.000000%][Avg. samples/sec  9.78M on 217.5K tris]
+[Elapsed time:  88/120sec][Samples 1334/0][Convergence 0.000000%][Avg. samples/sec  9.66M on 217.5K tris]
+[Elapsed time:  89/120sec][Samples 1354/0][Convergence 0.000000%][Avg. samples/sec  9.69M on 217.5K tris]
+[Elapsed time:  90/120sec][Samples 1374/0][Convergence 0.000000%][Avg. samples/sec  9.72M on 217.5K tris]
+[Elapsed time:  91/120sec][Samples 1374/0][Convergence 0.000000%][Avg. samples/sec  9.62M on 217.5K tris]
+[Elapsed time:  92/120sec][Samples 1393/0][Convergence 0.000000%][Avg. samples/sec  9.64M on 217.5K tris]
+[Elapsed time:  93/120sec][Samples 1406/0][Convergence 0.000000%][Avg. samples/sec  9.63M on 217.5K tris]
+[Elapsed time:  94/120sec][Samples 1426/0][Convergence 0.000000%][Avg. samples/sec  9.66M on 217.5K tris]
+[Elapsed time:  95/120sec][Samples 1439/0][Convergence 0.000000%][Avg. samples/sec  9.64M on 217.5K tris]
+[Elapsed time:  96/120sec][Samples 1439/0][Convergence 0.000000%][Avg. samples/sec  9.54M on 217.5K tris]
+[Elapsed time:  97/120sec][Samples 1458/0][Convergence 0.000000%][Avg. samples/sec  9.57M on 217.5K tris]
+[Elapsed time:  98/120sec][Samples 1471/0][Convergence 0.000000%][Avg. samples/sec  9.55M on 217.5K tris]
+[Elapsed time:  99/120sec][Samples 1491/0][Convergence 0.000000%][Avg. samples/sec  9.58M on 217.5K tris]
+[Elapsed time: 100/120sec][Samples 1504/0][Convergence 0.000000%][Avg. samples/sec  9.57M on 217.5K tris]
+[Elapsed time: 101/120sec][Samples 1504/0][Convergence 0.000000%][Avg. samples/sec  9.47M on 217.5K tris]
+[Elapsed time: 102/120sec][Samples 1523/0][Convergence 0.000000%][Avg. samples/sec  9.50M on 217.5K tris]
+[Elapsed time: 103/120sec][Samples 1536/0][Convergence 0.000000%][Avg. samples/sec  9.49M on 217.5K tris]
+[Elapsed time: 104/120sec][Samples 1556/0][Convergence 0.000000%][Avg. samples/sec  9.51M on 217.5K tris]
+[Elapsed time: 105/120sec][Samples 1568/0][Convergence 0.000000%][Avg. samples/sec  9.50M on 217.5K tris]
+[Elapsed time: 106/120sec][Samples 1568/0][Convergence 0.000000%][Avg. samples/sec  9.41M on 217.5K tris]
+[Elapsed time: 107/120sec][Samples 1588/0][Convergence 0.000000%][Avg. samples/sec  9.44M on 217.5K tris]
+[Elapsed time: 108/120sec][Samples 1601/0][Convergence 0.000000%][Avg. samples/sec  9.42M on 217.5K tris]
+[Elapsed time: 109/120sec][Samples 1621/0][Convergence 0.000000%][Avg. samples/sec  9.45M on 217.5K tris]
+[Elapsed time: 110/120sec][Samples 1633/0][Convergence 0.000000%][Avg. samples/sec  9.44M on 217.5K tris]
+[Elapsed time: 111/120sec][Samples 1633/0][Convergence 0.000000%][Avg. samples/sec  9.35M on 217.5K tris]
+[Elapsed time: 112/120sec][Samples 1653/0][Convergence 0.000000%][Avg. samples/sec  9.38M on 217.5K tris]
+[Elapsed time: 113/120sec][Samples 1666/0][Convergence 0.000000%][Avg. samples/sec  9.37M on 217.5K tris]
+[Elapsed time: 114/120sec][Samples 1686/0][Convergence 0.000000%][Avg. samples/sec  9.40M on 217.5K tris]
+[Elapsed time: 115/120sec][Samples 1698/0][Convergence 0.000000%][Avg. samples/sec  9.38M on 217.5K tris]
+[Elapsed time: 116/120sec][Samples 1698/0][Convergence 0.000000%][Avg. samples/sec  9.30M on 217.5K tris]
+[Elapsed time: 117/120sec][Samples 1718/0][Convergence 0.000000%][Avg. samples/sec  9.33M on 217.5K tris]
+[Elapsed time: 118/120sec][Samples 1731/0][Convergence 0.000000%][Avg. samples/sec  9.32M on 217.5K tris]
+[Elapsed time: 119/120sec][Samples 1750/0][Convergence 0.000000%][Avg. samples/sec  9.34M on 217.5K tris]
+[LuxCore][122.094] Outputting film: image.png type: 2
+[LuxCore][122.469] Done.

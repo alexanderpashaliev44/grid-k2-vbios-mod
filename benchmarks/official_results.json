@@ -1,0 +1,197 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GRID K2 (2x GK104 sm_30, 3072 CUDA cores, 2x 4 GB GDDR5, PCI 10DE:11BF)",
+    "vbios_versions": {
+      "die_0": "80.04.F5.00.01",
+      "die_1": "80.04.F5.00.02"
+    },
+    "stock_clocks_mhz": {
+      "core": 745,
+      "memory": 2500,
+      "mem_effective_mts": 5000,
+      "tdp_per_die_w": 117.5
+    },
+    "modded_clocks_mhz": {
+      "core": 954,
+      "memory": 3004,
+      "mem_effective_mts": 6008,
+      "tdp_per_die_w": 125.0
+    },
+    "gtx690_reference_spec": {
+      "core_base_mhz": 915,
+      "core_boost_mhz": 1019,
+      "memory_mhz": 3004,
+      "mem_effective_mts": 6008,
+      "vram_gb": "4 (2x 2 GB)",
+      "tdp_total_w": 300
+    },
+    "driver": "NVIDIA Enterprise 369.49 WHQL (CUDA 8.0, OpenCL 1.2)",
+    "host_cpu": "Intel Xeon E5-2698 v3 (16C/32T, 64 GB DDR4)"
+  },
+  "clpeak_opencl": {
+    "stock_745mhz_per_die_gflops": [
+      1951.53,
+      1952.87
+    ],
+    "stock_745mhz_combined_gflops": 3904.41,
+    "stock_745mhz_per_die_bw_gbps": [
+      125.14,
+      125.12
+    ],
+    "stock_745mhz_combined_bw_gbps": 250.25,
+    "modded_954mhz_die0": {
+      "clock_mhz": 954,
+      "global_mem_bw_float4_gbps": 152.41,
+      "sp_compute_float4_gflops": 2459.54,
+      "dp_compute_double_gflops": 121.91,
+      "int32_compute_int16_giops": 486.31,
+      "pcie_map_read_gbps": 10.04,
+      "pcie_unmap_write_gbps": 12.39,
+      "kernel_launch_latency_us": 34.99
+    },
+    "modded_954mhz_die1": {
+      "clock_mhz": 954,
+      "global_mem_bw_float4_gbps": 152.32,
+      "sp_compute_float4_gflops": 2460.02,
+      "dp_compute_double_gflops": 121.91,
+      "int32_compute_int16_giops": 486.34,
+      "pcie_map_read_gbps": 10.24,
+      "pcie_unmap_write_gbps": 12.22,
+      "kernel_launch_latency_us": 32.7
+    },
+    "modded_954mhz_combined_gflops": 4919.56,
+    "modded_954mhz_combined_bw_gbps": 304.73,
+    "modded_954mhz_combined_fp64_gflops": 243.82,
+    "modded_954mhz_combined_int32_giops": 972.65
+  },
+  "blender_2_93_18_cycles_bmw27": {
+    "stock_745mhz_1x_k2_s": 347.69,
+    "stock_745mhz_2x_k2_s": 176.01,
+    "modded_954mhz_1x_k2_s": 275.86,
+    "modded_954mhz_2x_k2_cold_s": 139.67,
+    "modded_954mhz_2x_k2_sustained_hot_s": 166.32,
+    "host_cpu_16c_xeon_s": 191.17,
+    "dual_die_scaling_cold_x": 1.98
+  },
+  "hashcat_6_2_6_opencl": {
+    "stock_745mhz": {
+      "2500": {
+        "per_gpu_hs": [
+          22076.0,
+          22111.0
+        ],
+        "total_hs": 44187.0,
+        "single_die_hs": 22073.0,
+        "dual_scaling_x": 2.0,
+        "label": "WPA/WPA2"
+      },
+      "0": {
+        "per_gpu_hs": [
+          1641381415.0,
+          1634497318.0
+        ],
+        "total_hs": 3275878733.0,
+        "label": "MD5"
+      },
+      "1000": {
+        "per_gpu_hs": [
+          1504237848.0,
+          1506341375.0
+        ],
+        "total_hs": 3010579223.0,
+        "label": "NTLM"
+      }
+    },
+    "modded_954mhz": {
+      "2500": {
+        "per_gpu_hs": [
+          28348.0,
+          28257.0
+        ],
+        "total_hs": 56605.0,
+        "single_die_hs": 28260.0,
+        "dual_scaling_x": 2.0,
+        "label": "WPA/WPA2"
+      },
+      "0": {
+        "per_gpu_hs": [
+          2102915302.0,
+          2094069791.0
+        ],
+        "total_hs": 4196985093.0,
+        "label": "MD5"
+      },
+      "1000": {
+        "per_gpu_hs": [
+          1922366805.0,
+          1924878391.0
+        ],
+        "total_hs": 3847245196.0,
+        "label": "NTLM"
+      },
+      "100": {
+        "label": "SHA1",
+        "per_gpu_hs": [
+          492086331.0,
+          492101487.0
+        ],
+        "total_hs": 984187818.0,
+        "single_die_hs": 492207600.0,
+        "dual_scaling_x": 2.0
+      },
+      "1400": {
+        "label": "SHA256",
+        "per_gpu_hs": [
+          224065772.0,
+          224093605.0
+        ],
+        "total_hs": 448159377.0,
+        "single_die_hs": 224116656.0,
+        "dual_scaling_x": 2.0
+      },
+      "22000": {
+        "label": "WPA-PBKDF2-PMKID+EAPOL",
+        "per_gpu_hs": [
+          28245.0,
+          28310.0
+        ],
+        "total_hs": 56555.0,
+        "single_die_hs": 28262.0,
+        "dual_scaling_x": 2.0
+      },
+      "1800": {
+        "label": "sha512crypt $6$",
+        "per_gpu_hs": [
+          14067.0,
+          14085.0
+        ],
+        "total_hs": 28152.0
+      }
+    }
+  },
+  "luxmark_3_1_opencl_120s": {
+    "luxball_hdr_2x_k2_ksps": 9340.0,
+    "luxball_hdr_1x_k2_die0_warm_ksps": 3580.0,
+    "microphone_2x_k2_ksps": 5070.0,
+    "max_temps_c": {
+      "luxball_2x": {
+        "0": 86,
+        "1": 75
+      },
+      "microphone_2x": {
+        "0": 89,
+        "1": 72
+      }
+    },
+    "max_power_w": {
+      "luxball_2x": {
+        "0": 125.38,
+        "1": 125.14
+      },
+      "microphone_2x": {
+        "0": 131.77,
+        "1": 122.5
+      }
+    }
+  }
+}

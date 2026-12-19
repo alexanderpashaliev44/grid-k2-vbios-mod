@@ -1,0 +1,48 @@
+﻿=== clpeak 1.1.0 NVIDIA Platform (-p 1) ===
+
+Platform: NVIDIA CUDA
+  Device: GRID K2
+    Driver version  : 369.49 (Win64)
+    Compute units   : 8
+    Clock frequency : 954 MHz
+
+    Global memory bandwidth (GBPS)
+      float   : 145.82
+      float2  : 149.36
+      float4  : 152.41
+      float8  : 121.38
+      float16 : 68.39
+
+    Single-precision compute (GFLOPS)
+      float   : 1926.72
+      float2  : 1912.81
+      float4  : 2459.54
+      float8  : 2439.33
+      float16 : 2451.40
+
+    No half precision support! Skipped
+
+    Double-precision compute (GFLOPS)
+      double   : 121.91
+      double2  : 121.77
+      double4  : 121.54
+      double8  : 121.03
+      double16 : 104.22
+
+    Integer compute (GIOPS)
+      int   : 486.05
+      int2  : 485.63
+      int4  : 485.67
+      int8  : 486.04
+      int16 : 486.31
+
+    Transfer bandwidth (GBPS)
+      enqueueWriteBuffer         : 5.07
+      enqueueReadBuffer          : 6.02
+      enqueueMapBuffer(for read) : 10.04
+        memcpy from mapped ptr   : 8.34
+      enqueueUnmap(after write)  : 12.39
+        memcpy to mapped ptr     : 8.97
+
+    Kernel launch latency : 34.99 us
+

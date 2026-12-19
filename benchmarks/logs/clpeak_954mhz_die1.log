@@ -1,0 +1,47 @@
+﻿
+Platform: NVIDIA CUDA
+  Device: GRID K2
+    Driver version  : 369.49 (Win64)
+    Compute units   : 8
+    Clock frequency : 954 MHz
+
+    Global memory bandwidth (GBPS)
+      float   : 145.81
+      float2  : 149.22
+      float4  : 152.32
+      float8  : 121.40
+      float16 : 67.72
+
+    Single-precision compute (GFLOPS)
+      float   : 1926.85
+      float2  : 1912.94
+      float4  : 2460.02
+      float8  : 2439.40
+      float16 : 2450.26
+
+    No half precision support! Skipped
+
+    Double-precision compute (GFLOPS)
+      double   : 121.91
+      double2  : 121.78
+      double4  : 121.55
+      double8  : 121.03
+      double16 : 104.23
+
+    Integer compute (GIOPS)
+      int   : 486.02
+      int2  : 485.69
+      int4  : 485.68
+      int8  : 486.05
+      int16 : 486.34
+
+    Transfer bandwidth (GBPS)
+      enqueueWriteBuffer         : 5.02
+      enqueueReadBuffer          : 5.86
+      enqueueMapBuffer(for read) : 10.24
+        memcpy from mapped ptr   : 9.14
+      enqueueUnmap(after write)  : 12.22
+        memcpy to mapped ptr     : 9.26
+
+    Kernel launch latency : 32.70 us
+

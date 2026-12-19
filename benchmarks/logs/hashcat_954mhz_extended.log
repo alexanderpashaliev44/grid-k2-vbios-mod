@@ -1,0 +1,336 @@
+--- MODE 100 (SHA1) 2x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #4: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #4: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+# option: --backend-devices=2,4
+# option: --optimized-kernel-enable
+2:100:954:3004:67.93:492086331
+4:100:954:3004:67.92:492101487
+Started: Sat Dec 19 20:52:49 2026
+Stopped: Sat Dec 19 20:53:02 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+
+--- MODE 100 (SHA1) 1x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+# option: --backend-devices=2
+# option: --optimized-kernel-enable
+2:100:954:3004:67.93:492207600
+Started: Sat Dec 19 20:53:02 2026
+Stopped: Sat Dec 19 20:53:10 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+
+--- MODE 1400 (SHA256) 2x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #4: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #4: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+# option: --backend-devices=2,4
+# option: --optimized-kernel-enable
+2:1400:954:3004:74.61:224065772
+4:1400:954:3004:74.61:224093605
+Started: Sat Dec 19 20:53:10 2026
+Stopped: Sat Dec 19 20:53:23 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+
+--- MODE 1400 (SHA256) 1x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+# option: --backend-devices=2
+# option: --optimized-kernel-enable
+2:1400:954:3004:74.61:224116656
+Started: Sat Dec 19 20:53:23 2026
+Stopped: Sat Dec 19 20:53:31 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+
+--- MODE 22000 (WPA-PBKDF2-PMKID+EAPOL) 2x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #4: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #4: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+# option: --backend-devices=2,4
+# option: --optimized-kernel-enable
+2:22000:954:3004:71.78:28245
+4:22000:954:3004:71.77:28310
+Started: Sat Dec 19 20:53:31 2026
+Stopped: Sat Dec 19 20:53:55 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+
+--- MODE 22000 (WPA-PBKDF2-PMKID+EAPOL) 1x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+# option: --backend-devices=2
+# option: --optimized-kernel-enable
+2:22000:954:3004:71.78:28262
+Started: Sat Dec 19 20:53:55 2026
+Stopped: Sat Dec 19 20:54:01 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+
+--- MODE 1800 (sha512crypt $6$) 2x K2 ---
+# version: v6.2.6
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #2: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #2: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #2: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #3: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+Failed to initialize the NVIDIA main driver CUDA runtime library.
+
+Failed to initialize NVIDIA RTC library.
+
+* Device #4: CUDA SDK Toolkit not installed or incorrectly installed.
+             CUDA SDK Toolkit required for proper device support and utilization.
+             Falling back to OpenCL runtime.
+
+* Device #4: This hardware has outdated CUDA compute capability (3.0).
+             For modern OpenCL performance, upgrade to hardware that supports
+             CUDA compute capability version 5.0 (Maxwell) or higher.
+* Device #4: WARNING! Kernel exec timeout is not disabled.
+             This may cause "CL_OUT_OF_RESOURCES" or related errors.
+             To disable the timeout, see: https://hashcat.net/q/timeoutpatch
+# option: --backend-devices=2,4
+# option: --optimized-kernel-enable
+2:1800:954:3004:57.59:14067
+4:1800:954:3004:57.55:14085
+Started: Sat Dec 19 20:54:01 2026
+Stopped: Sat Dec 19 20:54:13 2026
+
+cuFuncSetAttribute is missing from CUDA shared library.
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
+nvmlDeviceGetFanSpeed(): Not Supported
+
