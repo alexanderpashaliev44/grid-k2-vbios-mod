@@ -43,7 +43,6 @@ Both cards mount **two full 28 nm GK104-425 Kepler dies** (`2× 8 SMX = 3,072 CU
 2. **Die 0 vs. Die 1 Thermal Delta (`21–23°C`) Under Back-to-Back Load (`telemetry_sustained_954mhz.csv`)**:
    - Because the GRID K2 uses a linear passive server heatsink built for high-static-pressure 2U rack blowers, an open-case 120 mm fan cools the upstream die (**Die 1**, peak `70°C` / `116.2 W`) far better than the downstream die (**Die 0**).
    - When `2× K2` BMW27 started back-to-back right after `1× K2` BMW27 (with Die 0 already pre-heated at `91°C`), Die 0 hit NVIDIA's `92°C` HW Thermal Slowdown (`0x8` → `476 MHz`), stretching the pre-heated `2×` render from `139.67 s` to `166.32 s`.
-   - Under heavy OpenCL path tracing (`LuxMark v3.1`, 120 s sustained), Die 0 reached `86–89°C` / `125.4–131.8 W` and briefly touched its `125 W` power limit (`575/941 MHz` steps), while Die 1 stayed `72–75°C` / `122.5–125.1 W` at `941–954 MHz`.
 3. **Driver `369.49` Rapid OpenCL → CUDA Context-Switch Quirk**:
    - Launching a dual-GPU CUDA workload `<1 s` after an OpenCL app exits (before both dies drop back to `P8` idle) can latch Kepler's `SW Power Cap` (`0x4`, `575 MHz`) for the duration of that CUDA context (~`72 W/die`, stretching `2×` BMW27 to `217.62 s`). Allowing a `~5–10 s` `P8` idle drop between OpenCL and CUDA launches eliminates the issue completely.
 4. **Mitigation for Permanent Installs**:

@@ -42,27 +42,15 @@
     "modded_954mhz_die0": {
       "clock_mhz": 954,
       "global_mem_bw_float4_gbps": 152.41,
-      "sp_compute_float4_gflops": 2459.54,
-      "dp_compute_double_gflops": 121.91,
-      "int32_compute_int16_giops": 486.31,
-      "pcie_map_read_gbps": 10.04,
-      "pcie_unmap_write_gbps": 12.39,
-      "kernel_launch_latency_us": 34.99
+      "sp_compute_float4_gflops": 2459.54
     },
     "modded_954mhz_die1": {
       "clock_mhz": 954,
       "global_mem_bw_float4_gbps": 152.32,
-      "sp_compute_float4_gflops": 2460.02,
-      "dp_compute_double_gflops": 121.91,
-      "int32_compute_int16_giops": 486.34,
-      "pcie_map_read_gbps": 10.24,
-      "pcie_unmap_write_gbps": 12.22,
-      "kernel_launch_latency_us": 32.7
+      "sp_compute_float4_gflops": 2460.02
     },
     "modded_954mhz_combined_gflops": 4919.56,
-    "modded_954mhz_combined_bw_gbps": 304.73,
-    "modded_954mhz_combined_fp64_gflops": 243.82,
-    "modded_954mhz_combined_int32_giops": 972.65
+    "modded_954mhz_combined_bw_gbps": 304.73
   },
   "blender_2_93_18_cycles_bmw27": {
     "stock_745mhz_1x_k2_s": 347.69,
@@ -70,7 +58,6 @@
     "modded_954mhz_1x_k2_s": 275.86,
     "modded_954mhz_2x_k2_cold_s": 139.67,
     "modded_954mhz_2x_k2_sustained_hot_s": 166.32,
-    "host_cpu_16c_xeon_s": 191.17,
     "dual_die_scaling_cold_x": 1.98
   },
   "hashcat_6_2_6_opencl": {
@@ -148,49 +135,6 @@
         "total_hs": 448159377.0,
         "single_die_hs": 224116656.0,
         "dual_scaling_x": 2.0
-      },
-      "22000": {
-        "label": "WPA-PBKDF2-PMKID+EAPOL",
-        "per_gpu_hs": [
-          28245.0,
-          28310.0
-        ],
-        "total_hs": 56555.0,
-        "single_die_hs": 28262.0,
-        "dual_scaling_x": 2.0
-      },
-      "1800": {
-        "label": "sha512crypt $6$",
-        "per_gpu_hs": [
-          14067.0,
-          14085.0
-        ],
-        "total_hs": 28152.0
-      }
-    }
-  },
-  "luxmark_3_1_opencl_120s": {
-    "luxball_hdr_2x_k2_ksps": 9340.0,
-    "luxball_hdr_1x_k2_die0_warm_ksps": 3580.0,
-    "microphone_2x_k2_ksps": 5070.0,
-    "max_temps_c": {
-      "luxball_2x": {
-        "0": 86,
-        "1": 75
-      },
-      "microphone_2x": {
-        "0": 89,
-        "1": 72
-      }
-    },
-    "max_power_w": {
-      "luxball_2x": {
-        "0": 125.38,
-        "1": 125.14
-      },
-      "microphone_2x": {
-        "0": 131.77,
-        "1": 122.5
       }
     }
   }
